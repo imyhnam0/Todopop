@@ -1,10 +1,10 @@
 # TODDI Privacy Policy
 
-Effective date: December 3, 2026
+Effective date: December 15, 2026
 
 TODDI is an iPhone app developed by Yunhyung Nam. This policy explains what happens to your information when you use it.
 
-**In short: TODDI does not collect any data.**
+**In short: your to-dos stay on your iPhone. TODDI sends only anonymous usage statistics, to help improve the app.**
 
 ## What stays on your device
 
@@ -16,11 +16,20 @@ If you back up your iPhone with iCloud or a computer, this data may be part of y
 
 Deleting the app deletes this data from your iPhone.
 
+## Usage statistics
+
+To learn which features are used and improve the app, TODDI sends anonymous usage statistics to PostHog (PostHog, Inc., servers in the United States).
+
+- What is sent: the names of screens you open; actions you take (finishing onboarding, adding a to-do and whether from the app, a widget or a shortcut, opening the subscription screen, and which subscription was purchased); app install, open and close; device information such as model, iOS version, app version and language; and a random identifier created for each install.
+- What is never sent: your to-dos or anything else you type, your location, your payment details, and the advertising identifier (IDFA).
+- PostHog may use your IP address to estimate your approximate region.
+
+These statistics are not used for advertising or for tracking you across other apps or websites, and they are not sold or shared.
+
 ## What the app does not do
 
-- No analytics or usage tracking
 - No advertising
-- No third-party SDKs
+- No third-party SDKs other than PostHog for the usage statistics above
 - No tracking across apps or websites
 
 ## Subscriptions
@@ -36,7 +45,7 @@ TODDI does not ask for access to your contacts, photos, camera, or microphone.
 
 ## Children
 
-TODDI does not collect data from anyone, including children.
+TODDI does not knowingly collect personal information from children.
 
 ## Changes
 
@@ -50,11 +59,11 @@ Questions about this policy: [open an issue](https://github.com/imyhnam0/Todopop
 
 # TODDI 개인정보 처리방침
 
-시행일: 2026년 12월 3일
+시행일: 2026년 12월 15일
 
 TODDI는 Yunhyung Nam이 만든 아이폰 앱입니다. 이 문서는 앱을 쓸 때 정보가 어떻게 다뤄지는지 설명합니다.
 
-**요약: TODDI는 어떤 데이터도 수집하지 않습니다.**
+**요약: 할 일은 아이폰 안에 남습니다. 앱을 고치는 데 쓰려고 익명 사용 통계만 보냅니다.**
 
 ## 기기에만 남는 것
 
@@ -66,11 +75,20 @@ TODDI의 iCloud가 켜져 있으면 같은 Apple 계정을 쓰는 다른 기기�
 
 앱을 지우면 이 데이터도 아이폰에서 지워집니다.
 
+## 사용 통계
+
+어떤 기능이 쓰이는지 알고 앱을 고치기 위해, TODDI는 익명 사용 통계를 PostHog(PostHog, Inc., 미국 서버)로 보냅니다.
+
+- 보내는 것: 연 화면의 이름, 한 동작(처음 안내 마치기, 할 일 추가와 앱·위젯·단축어 중 어디서 추가했는지, 구독 화면 열기, 어떤 구독을 샀는지), 앱 설치·열기·닫기, 기기 종류·iOS 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
+- 보내지 않는 것: 할 일을 비롯해 입력한 내용, 위치, 결제 정보, 광고 식별자(IDFA)
+- PostHog는 대략적인 지역을 알기 위해 IP 주소를 쓸 수 있습니다.
+
+이 통계는 광고나 다른 앱·웹사이트에 걸친 추적에 쓰이지 않으며, 판매하거나 다른 곳과 공유하지 않습니다.
+
 ## 앱이 하지 않는 것
 
-- 분석이나 사용 기록 추적 없음
 - 광고 없음
-- 타사 SDK 없음
+- 위 사용 통계를 위한 PostHog 외에 타사 SDK 없음
 - 다른 앱이나 웹사이트에 걸친 추적 없음
 
 ## 구독
@@ -86,7 +104,7 @@ TODDI는 연락처, 사진, 카메라, 마이크에 접근을 요청하지 않�
 
 ## 어린이
 
-TODDI는 어린이를 포함해 누구에게서도 데이터를 수집하지 않습니다.
+TODDI는 어린이의 개인정보를 의도적으로 수집하지 않습니다.
 
 ## 변경
 
