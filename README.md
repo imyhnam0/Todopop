@@ -35,12 +35,6 @@ Open a to-do (or add a new one) and turn on **Reminder**. Pick a time, the days 
 **A reminder didn't appear.**
 Open Settings > Apps > TODDI and check that alarms (iOS 26 or later) or notifications are allowed. Also check that the reminder's switch is on in the list.
 
-**How do I cancel or change my subscription?**
-Open Settings, tap your name, then tap **Subscriptions**. Subscriptions are billed and managed by Apple.
-
-**I subscribed, but the app still shows the subscription screen.**
-Tap **Restore Purchases** on that screen. Make sure you're signed in with the same Apple Account you used to subscribe.
-
 **Where are my to-dos stored?**
 Only on your iPhone. There is no account and nothing is uploaded. If you delete the app, your to-dos are deleted with it.
 
@@ -86,12 +80,6 @@ TODDI는 할 일 목록을 잠금 화면에 올려 두는 아이폰용 할 일 �
 
 **알림이 오지 않았어요.**
 설정 > 앱 > TODDI에서 알람(iOS 26 이상) 또는 알림이 허용되어 있는지 확인하세요. 목록에서 그 알림의 스위치가 켜져 있는지도 확인하세요.
-
-**구독을 해지하거나 바꾸려면 어떻게 하나요?**
-설정에서 이름을 누른 뒤 **구독**을 누르세요. 구독의 결제와 관리는 Apple이 합니다.
-
-**구독했는데 구독 화면이 계속 나와요.**
-그 화면에서 **구매 복원**을 누르세요. 구독할 때 쓴 Apple 계정으로 로그인되어 있는지 확인하세요.
 
 **할 일은 어디에 저장되나요?**
 아이폰에만 저장됩니다. 계정이 없고 어디에도 올라가지 않습니다. 앱을 지우면 할 일도 함께 지워집니다.
