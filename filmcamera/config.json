@@ -1,0 +1,6 @@
+{
+  "min_version": {"ios": "1.0.0", "android": "1.0.0"},
+  "notice": null,
+  "raw_keep_days": 7,
+  "lite_pipeline_devices": {"android": [], "ios": []}
+}
