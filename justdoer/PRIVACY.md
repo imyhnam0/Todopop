@@ -48,7 +48,7 @@
 
 ## 권한
 
-권한은 모두 선택입니다. 허용하지 않아도 직접 체크해서 어떤 퀘스트든 끝낼 수 있습니다.
+권한은 모두 선택입니다. 허용하지 않아도 모든 퀘스트를 할 수 있습니다.
 
 - **카메라:** 퀘스트를 했다는 사진을 찍을 때 씁니다. 찍은 사진은 앱 안에만 두고 사진 보관함에 넣지 않습니다. 사진 속 물건(책, 컵 등)은 아이폰에 들어 있는 사진 인식 기능으로 휴대폰 안에서 찾습니다.
 - **건강(읽기만):** 건강 앱을 연결하면 걷기나 제시간에 자기 같은 퀘스트를 확인하려고 걸음 수, 오른 층수, 운동, 수면 기록을 읽습니다. 모두 휴대폰 안에서 이뤄집니다. 앱에는 퀘스트의 목표를 채웠는지와 이번 주 걸음 수의 합만 남깁니다. 건강 앱에는 아무것도 쓰지 않습니다. 건강 기록은 광고에 쓰지 않으며 누구와도 공유하지 않습니다.
@@ -165,7 +165,7 @@ The server for the two features runs on Google LLC (googlekrsupport@google.com).
 
 ## Permissions
 
-Every permission is optional. Without it you can still complete any quest by checking it off yourself.
+Every permission is optional, and you can complete every quest without it.
 
 - **Camera:** to take a photo for a quest. The photo stays in the app and is not added to your photo library. To find the object in it, such as a book or a cup, the app uses the image recognition built into the iPhone, on your phone.
 - **Health (read only):** if you connect the Health app, JustDoer reads steps, flights climbed, workouts and sleep to check quests such as walking or going to bed on time. This happens on your phone. The app keeps only whether a quest's goal was reached and your step total for the week. It writes nothing to the Health app. Health data is never used for advertising and never shared with anyone.
