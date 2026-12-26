@@ -40,7 +40,7 @@
 능력치의 단계가 오르면 그 갈래의 퀘스트도 조금씩 많아져요. 벅차면 퀘스트 탭에서 더 쉬운 퀘스트로 바꿔 담으세요. 하루에 하나만 해도 연속 기록은 이어져요.
 
 **친구와 함께 하려면 어떻게 하나요?**
-기록 탭의 **친구와 함께 잇기**를 켜고 **초대하기**에서 만든 코드를 친구에게 보내세요. 코드는 사흘 안에 한 사람이 쓸 수 있고, 친구는 다섯 명까지 이을 수 있어요. 둘 다 하나라도 한 날만 이어져요.
+기록 탭의 **친구와 함께 잇기**를 켜고 **초대하기**에서 만든 코드를 친구에게 보내세요. 코드 하나는 사흘 안에 한 사람이 쓸 수 있으니, 여러 친구를 부를 때는 친구마다 새 코드를 만들어 보내세요. 친구는 다섯 명까지 이을 수 있어요. 둘 다 하나라도 한 날만 이어져요.
 
 **주간 리그는 무엇인가요?**
 한 주 동안 퀘스트로 모은 별을 비슷한 사람들과 겨뤄요. 퀘스트를 한 날이 7일이 되면 **설정 > 주간 리그**에서 켤 수 있고, 다음 월요일 새벽 4시부터 시작해요. 다른 사람에게는 앱이 지어 준 이름과 캐릭터의 모습, 별의 수만 보여요.
@@ -120,7 +120,7 @@ At 4 a.m., so quests you finish after midnight still count for the day before.
 As a stat goes up a stage, its quests ask for a little more. If it is too much, swap in an easier quest in the Quests tab. One quest a day is enough to keep your streak.
 
 **How do I play with friends?**
-In the Records tab, turn on **Streaks with friends** and send a friend the code from **Invite**. One person can use a code within three days, and you can connect up to five friends. The shared streak goes on only when both of you complete at least one quest that day.
+In the Records tab, turn on **Streaks with friends** and send a friend the code from **Invite**. Each code works for one person within three days, so make a new one for each friend you invite. You can connect up to five friends. The shared streak goes on only when both of you complete at least one quest that day.
 
 **What is the weekly league?**
 You compare the stars you earn from quests in a week with people at a similar level. After seven days with a quest done, you can turn it on in **Settings > Weekly league**. It starts the next Monday at 4 a.m. Others see only a name made up by the app, your character's look and your stars.

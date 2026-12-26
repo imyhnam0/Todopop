@@ -1,6 +1,6 @@
 # 그냥 하는 거지 개인정보 처리방침
 
-시행일: 2026년 12월 26일
+시행일: 2026년 12월 27일
 
 그냥 하는 거지(JustDoer)는 Yunhyung Nam(이하 '개발자')이 만든 아이폰 앱으로, 현실에서 퀘스트를 해내면 도트 캐릭터가 자랍니다. 이 문서는 앱을 쓸 때 정보가 어떻게 다뤄지는지 설명합니다.
 
@@ -51,8 +51,8 @@
 
 | 기능 | 서버에 올리는 것 | 볼 수 있는 사람 | 지우는 때 |
 |---|---|---|---|
-| 친구와 함께 잇기 | 캐릭터의 이름과 모습, 처음 시작한 날, 날마다 하나라도 했는지, 남은 수호 등불의 수, 이어진 친구, 정해진 말로 보낸 응원, 초대 코드 | 코드로 이어진 친구(다섯 명까지) | 끄면 바로. 앱을 1년 동안 열지 않으면 저절로. 초대 코드는 사흘 뒤 |
-| 주간 리그 | 앱이 지어 준 이름, 캐릭터와 동물의 모습, 그 주에 모은 별의 수, 들어간 방 | 같은 방에 모인 사람(서른 명까지) | 나가면 바로. 방은 그 주가 끝나고 이레 뒤, 어느 방에 있었는지는 30일 뒤 |
+| 친구와 함께 잇기 | 캐릭터의 이름과 모습, 처음 시작한 날, 날마다 하나라도 했는지와 하지 않아도 이어진 날(쉬는 날, 등불이 지킨 날), 남은 수호 등불의 수, 이어진 친구, 정해진 말로 보낸 응원, 초대 코드 | 코드로 이어진 친구(다섯 명까지) | 끄면 바로. 앱을 1년 동안 열지 않으면 저절로. 초대 코드는 사흘 뒤 |
+| 주간 리그 | 앱이 지어 준 이름, 캐릭터와 동물의 모습, 지금 있는 리그, 그 주에 모은 별의 수, 지난주에 모은 별의 어림수(비슷한 사람끼리 모으는 데만 쓰고 남에게 보이지 않음), 들어간 방 | 같은 방에 모인 사람(서른 명까지) | 나가면 바로. 방은 그 주가 끝나고 이레 뒤, 어느 방에 있었는지는 30일 뒤 |
 | 두 기능의 로그인 | 무작위로 만든 계정 번호, 계정을 만든 때와 마지막으로 접속한 때 | 다른 이용자에게는 보이지 않음 | 두 기능을 모두 끄면 바로 |
 
 - 이메일, 전화번호, 비밀번호는 묻지 않습니다. 앱이 무작위 번호로 로그인합니다.
@@ -143,7 +143,7 @@ Yunhyung Nam · 123imyhnam123@gmail.com
 
 # JustDoer Privacy Policy
 
-Effective date: December 26, 2026
+Effective date: December 27, 2026
 
 JustDoer (그냥 하는 거지) is an iPhone app made by Yunhyung Nam ("the developer") in which a pixel character grows as you complete real-life quests. This policy explains what happens to your information when you use it.
 
@@ -194,8 +194,8 @@ Both features are off at first. Only people who turn them on use them, and every
 
 | Feature | What is uploaded | Who can see it | When it is deleted |
 |---|---|---|---|
-| Streaks with friends | your character's name and look, the day you started, whether you completed at least one quest each day, how many guardian lanterns you have left, your connected friends, cheers chosen from set phrases, and invite codes | friends connected by a code (up to five) | right away when you turn it off; by itself after a year without opening the app; invite codes after three days |
-| Weekly league | a name made up by the app, your character's and pet's look, the number of stars you earned that week, and the room you are in | people in the same room (up to thirty) | right away when you leave; rooms seven days after the week ends, and the note of which room you were in 30 days after |
+| Streaks with friends | your character's name and look, the day you started, whether you completed at least one quest each day, the days your streak was kept without one (rest days and days saved by a lantern), how many guardian lanterns you have left, your connected friends, cheers chosen from set phrases, and invite codes | friends connected by a code (up to five) | right away when you turn it off; by itself after a year without opening the app; invite codes after three days |
+| Weekly league | a name made up by the app, your character's and pet's look, the league you are in, the number of stars you earned that week, a rough range of last week's stars (used only to group similar people and never shown), and the room you are in | people in the same room (up to thirty) | right away when you leave; rooms seven days after the week ends, and the note of which room you were in 30 days after |
 | Sign-in for both | a random account number, when the account was made and when it last connected | not shown to other users | right away when both features are off |
 
 - The app never asks for an email address, phone number or password. It signs in with a random number.
