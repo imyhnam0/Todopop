@@ -3,6 +3,27 @@
 그냥 하는 거지는 현실에서 한 일로 판타지 세계의 도트 캐릭터를 키우는 게임입니다. 처음에는 거지로 시작하고, 스트레칭이나 책 읽기 같은 퀘스트를 해낼 때마다 능력치와 옷, 무기, 집이 함께 자랍니다.
 
 - [개인정보 처리방침](PRIVACY.md)
+- [이용약관(Apple 표준 EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
+
+## 이용권
+
+**앱을 쓰려면 이용권이 있어야 하나요?**
+네. 캐릭터를 만들고 처음 할 퀘스트를 고르는 데까지는 누구나 해 볼 수 있고, 그다음부터는 이용권이 필요해요. 값은 이용권 화면에 나라에 맞게 보여요. 광고는 없고, 코인을 따로 팔지도 않아요.
+
+**연간, 월간, 평생은 무엇이 다른가요?**
+쓸 수 있는 기능은 모두 같아요. 연간과 월간은 해지할 때까지 자동으로 갱신되는 구독이고, 평생 이용권은 한 번만 결제해요. 구독 중에 평생 이용권을 사면 남은 구독은 직접 해지해 주세요.
+
+**구독은 어떻게 해지하나요?**
+휴대폰의 **설정 > 맨 위의 내 이름 > 구독 > 그냥 하는 거지 > 구독 취소**에서 해지해요. 앱의 **설정 > 이용권**을 눌러도 열려요. 해지해도 이미 결제한 기간이 끝날 때까지는 계속 쓸 수 있어요. 앱을 지우는 것만으로는 해지되지 않아요.
+
+**환불받고 싶어요.**
+결제와 환불은 Apple이 처리해요. [reportaproblem.apple.com](https://reportaproblem.apple.com)에서 그냥 하는 거지를 골라 요청해 주세요.
+
+**휴대폰을 바꿨더니 이용권이 없다고 나와요.**
+이용권을 산 Apple 계정으로 로그인한 뒤, 이용권 화면 아래의 **구매 복원**을 눌러 주세요.
+
+**이용권이 끝나면 내 기록은 어떻게 되나요?**
+휴대폰에 그대로 남아 있어요. 이용권 화면 아래의 **기록 보관하기**로 파일을 만들어 둘 수도 있고, 다시 이용권을 사면 하던 데서 이어서 할 수 있어요.
 
 ## 자주 묻는 질문
 
@@ -31,7 +52,7 @@
 쓰던 휴대폰의 **설정 > 기록 보관하기**에서 파일을 만들어 파일 앱에 두거나 나에게 보내세요. 새 휴대폰에서는 첫 화면의 **시작하기** 옆에 있는 **불러오기**를 누르고 그 파일을 고르면 돼요. 불러오면 그 휴대폰에 있던 기록은 바뀌어요. 친구와 리그는 파일에 들어가지 않으니 새 휴대폰에서 다시 켜 주세요.
 
 **걷기, 운동, 잠 퀘스트가 저절로 확인되지 않아요.**
-**설정 > 건강 앱 연결**을 켜 주세요. 이미 켜져 있으면 건강 앱에서 이 앱이 기록을 읽을 수 있게 되어 있는지 확인해 주세요. 직접 체크해도 괜찮아요.
+앱의 **설정 > 건강 앱 연결**을 켜 주세요. 이미 켜져 있으면 건강 앱에서 이 앱이 기록을 읽을 수 있게 되어 있는지 확인해 주세요. 직접 체크해도 괜찮아요.
 
 **사진을 알아보지 못했어요.**
 점수와 코인은 똑같이 받아요. 별의 수만 달라요.
@@ -41,6 +62,12 @@
 
 **위젯은 어떻게 놓나요?**
 홈 화면의 빈 곳을 길게 누르고 **편집 > 위젯 추가**에서 **그냥 하는 거지**를 찾으면 돼요.
+
+**앱의 언어를 바꾸고 싶어요.**
+앱은 휴대폰의 언어를 따라가요. 서른세 가지 말을 해요. 휴대폰의 **설정 > 앱 > 그냥 하는 거지 > 언어**에서 이 앱만 다른 언어로 바꿀 수도 있어요.
+
+**사용 통계를 보내고 싶지 않아요.**
+앱의 **설정 > 사용 통계 보내기**를 끄면 돼요.
 
 **내 기록을 지우고 싶어요.**
 적은 글과 사진은 기록 탭의 **내가 남긴 것**에서 하나씩 지울 수 있어요. 앱을 지우면 모든 기록이 지워져요.
@@ -53,52 +80,77 @@
 
 # JustDoer Support
 
-JustDoer (그냥 하는 거지) is a game where a pixel character in a fantasy world grows when you do things in real life. You start as a beggar. Finish a quest, such as stretching or reading, and your stats, outfit, weapon and house grow with you.
+JustDoer is a game where a pixel character in a fantasy world grows when you do things in real life. You start as a beggar. Finish a quest, such as stretching or reading, and your stats, outfit, weapon and house grow with you.
 
 - [Privacy Policy](PRIVACY.md)
+- [Terms of Use (Apple Standard EULA)](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)
 
-The app is in Korean. Korean menu names are shown next to the English ones below.
+## Passes
+
+**Do I need a pass to use the app?**
+Yes. Anyone can make a character and choose the first quests. After that you need a pass. Prices are shown on the pass screen in your local currency. There are no ads, and coins are never sold.
+
+**How do the yearly, monthly and lifetime passes differ?**
+They unlock the same features. The yearly and monthly passes are subscriptions that renew automatically until you cancel. The lifetime pass is paid once. If you buy it while subscribed, please cancel the remaining subscription yourself.
+
+**How do I cancel?**
+On your iPhone, go to **Settings > your name > Subscriptions > JustDoer > Cancel Subscription**. You can also open it from the app: **Settings > Pass**. You can keep using the app until the period you paid for ends. Deleting the app does not cancel a subscription.
+
+**How do I get a refund?**
+Apple handles payments and refunds. Choose JustDoer at [reportaproblem.apple.com](https://reportaproblem.apple.com) and send a request.
+
+**I changed phones and my pass is gone.**
+Sign in with the Apple Account you bought it with, then tap **Restore purchase** at the bottom of the pass screen.
+
+**What happens to my records when my pass ends?**
+They stay on your phone. You can put them into a file with **Back up my progress** at the bottom of the pass screen, and if you get a pass again you continue where you left off.
 
 ## Common questions
 
 **I missed a day. Do I lose anything?**
-No. Points, coins and items never go down. Only the streak starts again, and a shield (수호 등불) keeps it for you if you have one.
+No. Points, coins and items never go down. Only the streak starts again, and a guardian lantern keeps it for you if you have one.
 
 **I'm travelling or sick.**
-Choose rest days in **Settings (설정) > Rest days (쉬는 날)**. Your streak waits for you on those days.
+Choose rest days in **Settings > Rest days**. Your streak waits for you on those days.
 
 **When does a new day start?**
 At 4 a.m., so quests you finish after midnight still count for the day before.
 
 **The quests are getting harder.**
-As a stat goes up a stage, its quests ask for a little more. If it is too much, swap in an easier quest in the Quest tab (퀘스트). One quest a day is enough to keep your streak.
+As a stat goes up a stage, its quests ask for a little more. If it is too much, swap in an easier quest in the Quests tab. One quest a day is enough to keep your streak.
 
 **How do I play with friends?**
-In the Log tab (기록), turn on **Streak with Friends (친구와 함께 잇기)** and send a friend the code from **Invite (초대하기)**. One person can use a code within three days, and you can connect up to five friends. The shared streak goes on only when both of you complete at least one quest that day.
+In the Records tab, turn on **Streaks with friends** and send a friend the code from **Invite**. One person can use a code within three days, and you can connect up to five friends. The shared streak goes on only when both of you complete at least one quest that day.
 
-**What is the Weekly League?**
-You compare the stars you earn from quests in a week with people at a similar level. After seven days with a quest done, you can turn it on in **Settings (설정) > Weekly League (주간 리그)**. It starts the next Monday at 4 a.m. Others see only a name made up by the app, your character's look and your stars.
+**What is the weekly league?**
+You compare the stars you earn from quests in a week with people at a similar level. After seven days with a quest done, you can turn it on in **Settings > Weekly league**. It starts the next Monday at 4 a.m. Others see only a name made up by the app, your character's look and your stars.
 
 **How do I delete my account and what is on the server?**
-Tap **Turn off friends (친구 기능 끄기)** at the bottom of the friends screen, and turn off **Settings (설정) > Weekly League (주간 리그)**. It is deleted right away, and when both are off your account is deleted too. Please do this before you delete the app.
+Tap **Turn off friends** at the bottom of the friends screen, and turn off **Settings > Weekly league**. It is deleted right away, and when both are off your account is deleted too. Please do this before you delete the app.
 
 **I'm changing phones. How do I move my records?**
-On the old phone, go to **Settings (설정) > Keep my records (기록 보관하기)** and save the file to the Files app or send it to yourself. On the new phone, tap **불러오기** next to **시작하기** on the first screen and choose that file. Loading a file replaces the records on that phone. Friends and the league are not part of the file, so turn them on again on the new phone.
+On the old phone, go to **Settings > Back up my progress** and save the file to the Files app or send it to yourself. On the new phone, tap **Load** next to **Get started** on the first screen and choose that file. Loading a file replaces the records on that phone. Friends and the league are not part of the file, so turn them on again on the new phone.
 
 **Walking, exercise or sleep quests aren't checked for me.**
-Turn on **Settings (설정) > Connect Health (건강 앱 연결)**. If it is already on, check that JustDoer is allowed to read your data in the Health app. You can also check these quests off yourself.
+In the app, turn on **Settings > Connect the Health app**. If it is already on, check that JustDoer is allowed to read your data in the Health app. You can also check these quests off yourself.
 
 **The app didn't recognize my photo.**
 You still get the full points and coins. Only the stars differ.
 
 **Reminders don't arrive.**
-Check that notifications are allowed for the app in the iPhone's Settings, and that **Settings (설정) > Quest reminders (퀘스트 알림)** is on in the app.
+Check that notifications are allowed for the app in the iPhone's Settings, and that **Settings > Quest reminders** is on in the app.
 
 **How do I add the widget?**
-Touch and hold an empty spot on the Home Screen, tap **Edit > Add Widget**, and search for **그냥 하는 거지**.
+Touch and hold an empty spot on the Home Screen, tap **Edit > Add Widget**, and search for **JustDoer**.
+
+**How do I change the app's language?**
+The app follows your iPhone's language and speaks 33 of them. You can also set a different language just for this app in your iPhone's **Settings > Apps > JustDoer > Language**.
+
+**I don't want to share usage statistics.**
+Turn off **Settings > Share usage stats** in the app.
 
 **How do I delete my data?**
-Delete a note or photo in the Log tab, under **What I left (내가 남긴 것)**. Deleting the app deletes everything.
+Delete a note or photo in the Records tab, under **My keepsakes**. Deleting the app deletes everything.
 
 ## Contact
 

@@ -1,10 +1,10 @@
 # 그냥 하는 거지 개인정보 처리방침
 
-시행일: 2026년 12월 25일
+시행일: 2026년 12월 26일
 
 그냥 하는 거지(JustDoer)는 Yunhyung Nam(이하 '개발자')이 만든 아이폰 앱으로, 현실에서 퀘스트를 해내면 도트 캐릭터가 자랍니다. 이 문서는 앱을 쓸 때 정보가 어떻게 다뤄지는지 설명합니다.
 
-**요약: 앱에서 한 일은 휴대폰 안에만 남습니다. '친구와 함께 잇기'와 '주간 리그'를 직접 켠 사람만 그 기능에 필요한 것을 서버에 올리고, 끄면 바로 지웁니다. 이메일이나 전화번호를 묻는 가입도, 광고도, 추적도, 사용 통계도 없습니다.**
+**요약: 앱에 적은 글과 사진, 건강 기록은 휴대폰 안에만 남습니다. 앱을 고치는 데 쓰는 익명 사용 통계(앱 설정에서 끌 수 있고, 유럽에서는 켠 경우에만 보냅니다)와, 이용권을 확인하는 데 필요한 구매 정보를 보냅니다. '친구와 함께 잇기'와 '주간 리그'를 직접 켠 사람만 그 기능에 필요한 것을 서버에 올리고, 끄면 바로 지웁니다. 이메일이나 전화번호를 묻는 가입도, 광고도, 추적도, 정보 판매도 없습니다.**
 
 ## 기기에만 남는 것
 
@@ -16,9 +16,34 @@
 - 퀘스트를 하고 적은 글과 찍은 사진
 - 알림 시각, 자는 시각 같은 설정
 
-아래의 '친구와 함께 잇기'와 '주간 리그'에 적은 것 말고는 개발자를 비롯해 누구에게도 보내지 않습니다.
+아래에 적은 것 말고는 개발자를 비롯해 누구에게도 보내지 않습니다.
 
 아이폰을 iCloud나 컴퓨터로 백업하면 이 데이터가 본인의 백업에 포함될 수 있으며, 그 백업은 Apple이 본인의 Apple 계정으로 관리합니다.
+
+## 사용 통계
+
+어떤 기능이 쓰이는지 알고 앱을 고치기 위해, 앱은 익명 사용 통계를 인터넷으로 PostHog(PostHog, Inc., 미국 서버)에 보냅니다.
+
+- 보내는 것: 연 화면의 이름, 한 동작(시작할 때 어디까지 갔는지, 사용 안내를 본 만큼, 이용권 화면을 본 것과 연 곳, 구매의 시작·완료·취소·대기·실패·복원과 고른 이용권·무료 체험 여부, 깬 퀘스트가 다섯 갈래 가운데 어느 것인지와 점수·단계·직접 만든 것인지·확인한 방법, 단계가 오른 것, 산 물건의 종류, 주간 리그에 들어가거나 나간 것, 알림 허용 여부), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
+- 보내지 않는 것: 이름, 적은 글과 사진, 퀘스트의 제목, 친구, 건강 앱에서 읽은 것과 건강 앱으로 확인했다는 사실, 광고 식별자(IDFA)
+- IP 주소로 지역을 알아내지 않도록 설정했습니다. 다만 인터넷 연결의 특성상 PostHog가 접속할 때의 IP 주소를 받습니다.
+
+**끄는 방법:** 앱의 설정에서 '사용 통계 보내기'를 끄면 그때부터 보내지 않습니다. 꺼도 앱의 모든 기능을 그대로 쓸 수 있습니다.
+
+**유럽경제지역(EEA), 영국, 스위스:** 휴대폰의 지역이 이곳이면 '사용 통계 보내기'가 처음부터 꺼져 있습니다. 직접 켠 경우에만 보내며, 언제든 다시 끌 수 있습니다.
+
+이 통계는 광고나 다른 앱·웹사이트에 걸친 추적에 쓰이지 않으며, 판매하지 않습니다.
+
+## 구매
+
+이용권(연간·월간 구독, 평생)의 결제는 Apple(App Store)이 처리합니다. 카드 번호 같은 결제 수단 정보는 앱에 전달되지 않습니다.
+
+이용권이 있는지 확인하기 위해 앱은 RevenueCat(RevenueCat, Inc., 미국)을 씁니다.
+
+- RevenueCat이 받는 것: App Store의 구매 기록(고른 이용권, 가격과 통화, 산 때와 끝나는 때, 체험·갱신·해지·환불 여부), RevenueCat이 만든 임의의 식별자, 기기 종류·운영체제 버전·앱 버전·언어·스토어 국가, 접속할 때의 IP 주소
+- 보내지 않는 것: 이름, 퀘스트와 기록, 적은 글과 사진, 건강 기록, 친구와 리그의 계정 번호, 사용 통계에 쓰는 식별자
+
+이 정보는 이용권을 확인하고 되찾는 데, 그리고 판매 현황을 아는 데만 씁니다. 이용권을 확인하는 데 필요하므로 '사용 통계 보내기'를 꺼도 보냅니다.
 
 ## 친구와 함께 잇기, 주간 리그
 
@@ -37,14 +62,16 @@
 
 ## 정보를 맡기는 곳과 국외 이전
 
-개발자는 두 기능의 서버를 Google LLC(googlekrsupport@google.com)에 맡깁니다. 두 기능을 켜거나 쓸 때 암호화된 인터넷 연결로 보냅니다. 이 밖의 곳에는 법에 따른 요청이 있을 때가 아니면 정보를 제공하지 않습니다.
+개발자는 아래 회사에 정보 처리를 맡깁니다. 사용 통계와 구매 정보는 앱을 쓸 때, 친구와 리그의 정보는 두 기능을 켜거나 쓸 때 암호화된 인터넷 연결로 보냅니다. 이 밖의 곳에는 법에 따른 요청이 있을 때가 아니면 정보를 제공하지 않습니다.
 
-| 서비스 | 나라 | 보내는 정보 | 쓰는 목적 | 보관 기간 |
+| 받는 곳(연락처) | 나라 | 보내는 정보 | 쓰는 목적 | 보관 기간 |
 |---|---|---|---|---|
-| Google Cloud(서버와 데이터베이스) | 대한민국(서울). 실패한 요청의 기록은 Google의 다른 나라 시설에 남을 수 있음 | 위 표의 정보, 실패한 요청의 기록 | 두 기능의 제공, 고장의 원인 찾기 | 위에 적은 기간 |
-| Firebase Authentication(로그인) | 미국 | 계정 번호, 만든 때와 접속한 때, IP 주소, 앱과 운영체제의 종류 | 로그인과 부정한 사용 막기 | 두 기능을 모두 끌 때까지. IP 주소는 몇 주. 지운 계정은 Google의 백업에서도 180일 안에 없어짐 |
+| PostHog, Inc. (privacy@posthog.com) | 미국 | 위의 사용 통계 | 앱을 고치는 데 필요한 통계 | PostHog의 보관 기간(요금제에 따라 1년에서 최대 7년)이 지나면 삭제 |
+| RevenueCat, Inc. (compliance@revenuecat.com) | 미국 | 위의 구매 정보 | 이용권 확인과 복원, 판매 현황 | 이용권을 제공하는 동안. 삭제를 요청하면 지체 없이 삭제 |
+| Google LLC (googlekrsupport@google.com)의 Google Cloud(서버와 데이터베이스) | 대한민국(서울). 실패한 요청의 기록은 Google의 다른 나라 시설에 남을 수 있음 | 위 표의 정보, 실패한 요청의 기록 | 두 기능의 제공, 고장의 원인 찾기 | 위에 적은 기간 |
+| Google LLC의 Firebase Authentication(로그인) | 미국 | 계정 번호, 만든 때와 접속한 때, IP 주소, 앱과 운영체제의 종류 | 로그인과 부정한 사용 막기 | 두 기능을 모두 끌 때까지. IP 주소는 몇 주. 지운 계정은 Google의 백업에서도 180일 안에 없어짐 |
 
-**원하지 않을 때:** 두 기능을 켜지 않거나, 켰다면 끄면 됩니다. 앱의 다른 기능은 그대로 쓸 수 있습니다.
+**원하지 않을 때:** 사용 통계는 앱의 설정에서 끌 수 있고, 친구와 리그는 켜지 않거나, 켰다면 끄면 됩니다. 앱의 다른 기능은 그대로 쓸 수 있습니다. 구매 확인은 앱이 돌아가는 데 꼭 필요해 따로 끌 수 없습니다. 원하지 않으면 앱을 지우고 아래 이메일로 삭제를 요청해 주세요.
 
 ## 권한
 
@@ -72,7 +99,6 @@
 ## 앱이 하지 않는 것
 
 - 광고 없음, 다른 앱이나 웹사이트에 걸친 추적 없음, 정보 판매 없음
-- 사용 통계 없음
 - 연락처, 위치, 마이크, 사진 보관함에 이미 있는 사진 접근 없음
 
 ## 보관과 삭제
@@ -89,11 +115,13 @@
 내 정보를 보거나, 고치거나, 지우거나, 처리를 멈추거나, 동의를 거두어 달라고 언제든 요청할 수 있습니다. 요청해도 불이익은 없습니다.
 
 - 휴대폰의 기록은 앱에서 바로 보고, 고치고, 파일로 내보낼 수 있습니다.
+- **사용 통계**는 앱의 설정에서 바로 끌 수 있습니다. 이름이나 이메일과 이어져 있지 않아, 이미 보낸 통계 가운데 어느 것이 누구의 것인지는 개발자도 알 수 없습니다.
+- **구매 기록**은 아래 이메일로 App Store 영수증의 주문 번호를 알려 주시면 RevenueCat에 있는 것을 찾아 보여 드리거나 지웁니다. 지우면 '구매 복원'을 눌러 이용권을 다시 확인해야 할 수 있습니다. Apple이 가진 결제 기록은 Apple에 요청해 주세요.
 - 서버의 정보는 앱에서 이름과 모습을 바꾸면 함께 바뀌고, 위에 적은 방법으로 바로 지울 수 있습니다. 앱으로 하기 어려우면 아래 이메일로 알려 주세요.
 
 대한민국에서는 개인정보침해 신고센터(privacy.kisa.or.kr, 국번 없이 118)나 개인정보 분쟁조정위원회(kopico.go.kr, 1833-6972)에 도움을 받을 수 있습니다.
 
-유럽경제지역·영국·스위스에서 정보를 처리하는 근거는, 친구와 리그는 이용자가 켠 기능을 제공하는 계약의 이행이고, 접속 기록은 서버를 안전하게 지킬 정당한 이익입니다. 이곳에서 다른 나라로 보내는 정보에는 Google이 제공하는 표준계약조항(SCC) 같은 보호 장치가 적용됩니다. 사는 곳의 감독 기관에 민원을 낼 수도 있습니다.
+유럽경제지역·영국·스위스에서 정보를 처리하는 근거는, 사용 통계는 동의, 구매 정보와 친구·리그는 계약의 이행, 접속 기록은 서버를 안전하게 지킬 정당한 이익입니다. 이곳에서 다른 나라로 보내는 정보에는 각 회사가 제공하는 표준계약조항(SCC) 같은 보호 장치가 적용됩니다. 사는 곳의 감독 기관에 민원을 낼 수도 있습니다.
 
 ## 안전하게 지키는 방법
 
@@ -102,8 +130,6 @@
 ## 아동
 
 친구와 함께 잇기와 주간 리그는 만 14세부터 쓸 수 있습니다. 개발자는 아동(대한민국 만 14세 미만, 미국 만 13세 미만, 그 밖에는 그 나라의 법이 정한 나이)의 개인정보를 의도적으로 수집하지 않습니다. 아동의 정보가 모였다고 생각되면 알려 주세요. 바로 지우겠습니다.
-
-나머지 기능은 정보를 휴대폰 밖으로 보내지 않습니다.
 
 ## 변경
 
@@ -117,11 +143,11 @@ Yunhyung Nam · 123imyhnam123@gmail.com
 
 # JustDoer Privacy Policy
 
-Effective date: December 25, 2026
+Effective date: December 26, 2026
 
 JustDoer (그냥 하는 거지) is an iPhone app made by Yunhyung Nam ("the developer") in which a pixel character grows as you complete real-life quests. This policy explains what happens to your information when you use it.
 
-**In short: what you do in the app stays on your phone. Only if you turn on Streak with Friends (친구와 함께 잇기) or the Weekly League (주간 리그) does the app upload what that feature needs, and it is deleted right away when you turn it off. There is no sign-up asking for an email or phone number, no ads, no tracking and no usage statistics.**
+**In short: your notes, photos and Health data stay on your phone. The app sends anonymous usage statistics, which help improve it (you can turn them off in the app's settings, and in Europe they are sent only if you turn them on), and the purchase information needed to check your pass. Only if you turn on Streaks with friends or the Weekly league does the app upload what that feature needs, and it is deleted right away when you turn it off. There is no sign-up asking for an email or phone number, no ads, no tracking, and your information is not sold.**
 
 ## What stays on your device
 
@@ -133,18 +159,43 @@ The app keeps the following only in its own storage on your phone:
 - what you write and the photos you take when you complete a quest
 - your settings, such as reminder time and bedtime
 
-Apart from what is listed under Streak with Friends and Weekly League below, none of this is sent to the developer or anyone else.
+Apart from what is listed below, none of this is sent to the developer or anyone else.
 
 If you back up your iPhone with iCloud or a computer, this data may be part of that backup, which Apple manages under your Apple Account.
 
-## Streak with Friends and Weekly League
+## Usage statistics
+
+To learn which features are used and improve the app, JustDoer sends anonymous usage statistics over the internet to PostHog (PostHog, Inc., servers in the United States).
+
+- What is sent: the names of screens you open; actions you take (how far you got in the introduction and the guide, viewing the pass screen and where it was opened from, starting, completing, canceling, waiting for, failing or restoring a purchase, with the plan and whether it is a free trial, which of the five areas a completed quest belongs to, with its points, stage, whether you made it yourself and how it was checked, reaching a new stage, the kind of item you buy with coins, joining or leaving the Weekly league, and whether notifications were allowed); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
+- What is never sent: names, your notes and photos, quest titles, your friends, anything read from the Health app or the fact that a quest was checked with it, and the advertising identifier (IDFA).
+- The app is set not to work out your region from your IP address. As with any internet connection, PostHog still receives the IP address you connect from.
+
+**How to turn it off:** turn off "Share usage stats" in the app's settings, and nothing more is sent from then on. Every feature keeps working.
+
+**European Economic Area (EEA), United Kingdom and Switzerland:** if your iPhone's region is set to one of these, "Share usage stats" is off from the start. Statistics are sent only if you turn it on yourself, and you can turn it off again at any time.
+
+These statistics are not used for advertising or for tracking you across other apps or websites, and they are not sold.
+
+## Purchases
+
+Payments for passes (yearly and monthly subscriptions, and lifetime) are handled by Apple (App Store). Payment details such as card numbers are never passed to the app.
+
+To check whether you have a pass, the app uses RevenueCat (RevenueCat, Inc., United States).
+
+- What RevenueCat receives: your App Store purchase history for this app (the pass you chose, price and currency, when it was bought and when it ends, and whether it is a trial, renewed, canceled or refunded), a random identifier made by RevenueCat, device model, operating system version, app version, language and store country, and the IP address you connect from.
+- What is never sent: names, your quests and records, notes and photos, Health data, the account number used for friends and the league, and the identifier used for usage statistics.
+
+This information is used only to check and restore your pass and to understand sales. Because it is needed to check your pass, it is sent even if you turn off "Share usage stats".
+
+## Streaks with friends and Weekly league
 
 Both features are off at first. Only people who turn them on use them, and everything else in the app works without them. What is uploaded is used only to run these two features.
 
 | Feature | What is uploaded | Who can see it | When it is deleted |
 |---|---|---|---|
-| Streak with Friends | your character's name and look, the day you started, whether you completed at least one quest each day, how many shields you have left, your connected friends, cheers chosen from set phrases, and invite codes | friends connected by a code (up to five) | right away when you turn it off; by itself after a year without opening the app; invite codes after three days |
-| Weekly League | a name made up by the app, your character's and pet's look, the number of stars you earned that week, and the room you are in | people in the same room (up to thirty) | right away when you leave; rooms seven days after the week ends, and the note of which room you were in 30 days after |
+| Streaks with friends | your character's name and look, the day you started, whether you completed at least one quest each day, how many guardian lanterns you have left, your connected friends, cheers chosen from set phrases, and invite codes | friends connected by a code (up to five) | right away when you turn it off; by itself after a year without opening the app; invite codes after three days |
+| Weekly league | a name made up by the app, your character's and pet's look, the number of stars you earned that week, and the room you are in | people in the same room (up to thirty) | right away when you leave; rooms seven days after the week ends, and the note of which room you were in 30 days after |
 | Sign-in for both | a random account number, when the account was made and when it last connected | not shown to other users | right away when both features are off |
 
 - The app never asks for an email address, phone number or password. It signs in with a random number.
@@ -154,14 +205,16 @@ Both features are off at first. Only people who turn them on use them, and every
 
 ## Who processes the information, and where
 
-The server for the two features runs on Google LLC (googlekrsupport@google.com). Information is sent over an encrypted internet connection when you turn on or use the features. It is not given to anyone else unless the law requires it.
+The developer uses the companies below to process information. Usage statistics and purchase information are sent when you use the app, and friends and league information when you turn on or use those features, always over an encrypted internet connection. It is not given to anyone else unless the law requires it.
 
-| Service | Country | What is sent | Purpose | How long it is kept |
+| Company (contact) | Country | What is sent | Purpose | How long it is kept |
 |---|---|---|---|---|
-| Google Cloud (server and database) | South Korea (Seoul). Records of failed requests may be kept at Google facilities in other countries | the information in the table above, and records of failed requests | running the two features and finding the cause of failures | the periods given above |
-| Firebase Authentication (sign-in) | United States | account number, when it was made and last connected, IP address, app and system type | sign-in and preventing abuse | until both features are off; IP addresses for a few weeks; deleted accounts are gone from Google's backups within 180 days |
+| PostHog, Inc. (privacy@posthog.com) | United States | the usage statistics above | statistics for improving the app | deleted after PostHog's retention period (one to seven years, depending on the plan) |
+| RevenueCat, Inc. (compliance@revenuecat.com) | United States | the purchase information above | checking and restoring passes, understanding sales | while passes are offered; deleted without delay on request |
+| Google Cloud, Google LLC (googlekrsupport@google.com) (server and database) | South Korea (Seoul). Records of failed requests may be kept at Google facilities in other countries | the information in the table above, and records of failed requests | running the two features and finding the cause of failures | the periods given above |
+| Firebase Authentication, Google LLC (sign-in) | United States | account number, when it was made and last connected, IP address, app and system type | sign-in and preventing abuse | until both features are off; IP addresses for a few weeks; deleted accounts are gone from Google's backups within 180 days |
 
-**If you do not want this:** leave the two features off, or turn them off. The rest of the app keeps working.
+**If you do not want this:** turn off usage statistics in the app's settings, and leave friends and the league off, or turn them off. The rest of the app keeps working. Checking purchases is necessary for the app to work and cannot be turned off separately. If you do not want it, delete the app and email the address below to ask for deletion.
 
 ## Permissions
 
@@ -182,21 +235,20 @@ The Home Screen widget and the Lock Screen timer show your character and your qu
 
 These leave your phone only when you choose to send them:
 
-- **Backup file:** 기록 보관하기 (Keep my records) puts the records on your phone into one file, including what you wrote, your photos, and the quest results and weekly step total taken from Health. The file goes only where you send it. It is not protected by a password, so keep it somewhere only you can see.
+- **Backup file:** "Back up my progress" puts the records on your phone into one file, including what you wrote, your photos, and the quest results and weekly step total taken from Health. The file goes only where you send it. It is not protected by a password, so keep it somewhere only you can see.
 - **Growth card:** a picture with your character's look, title, level, points, day count and number of completed quests. It does not contain your name, your notes or your photos.
 - **Support and privacy pages:** these links open GitHub in your browser, where GitHub's own privacy policy applies.
 
 ## What the app does not do
 
 - No advertising, no tracking across apps or websites, and no selling of information
-- No usage statistics
 - No access to your contacts, location, microphone or the photos already in your photo library
 
 ## Keeping and deleting information
 
-- **Records on your phone** stay until you delete them or the app. You can delete a note or photo in the Log tab (기록), under 내가 남긴 것 (What I left). Deleting the app deletes everything from your phone.
-- **Streak with Friends:** tap 친구 기능 끄기 (Turn off friends) at the bottom of the friends screen, and what is on the server is deleted right away. You can also stop with a single friend.
-- **Weekly League:** turn off 주간 리그 (Weekly League) in Settings, and your place on the server is deleted right away.
+- **Records on your phone** stay until you delete them or the app. You can delete a note or photo in the Records tab, under "My keepsakes". Deleting the app deletes everything from your phone.
+- **Streaks with friends:** tap "Turn off friends" at the bottom of the friends screen, and what is on the server is deleted right away. You can also stop with a single friend.
+- **Weekly league:** turn off "Weekly league" in Settings, and your place on the server is deleted right away.
 - **Account:** when both are off, the account number is deleted too.
 
 **Please turn off both features before you delete the app.** If you delete the app without doing so, the information on the server is deleted by itself after the periods in the table above. What remains then is a random number that cannot be traced to you, and when it connected. To have it deleted sooner, email the address below with your character's name and the character names of your connected friends, and it will be found and deleted.
@@ -206,9 +258,11 @@ These leave your phone only when you choose to send them:
 You can ask at any time to see, correct or delete your information, to stop its use, or to withdraw your consent. Asking never puts you at a disadvantage.
 
 - You can see, change and export the records on your phone in the app yourself.
+- **Usage statistics** can be turned off in the app's settings at any time. They are not linked to a name or email, so even the developer cannot tell which of the statistics already sent are yours.
+- **Purchase records:** email the order number from your App Store receipt to the address below, and what RevenueCat has will be shown to you or deleted. After deletion you may need to tap "Restore purchase" to have your pass checked again. For payment records held by Apple, please ask Apple.
 - Changing your name or look in the app also changes it on the server, and you can delete what is there as described above. If you cannot do it in the app, email the address below.
 
-In the European Economic Area, the United Kingdom and Switzerland, the legal basis is performance of a contract for the friends and league features you turn on, and the legitimate interest of keeping the server safe for connection records. Safeguards such as the standard contractual clauses (SCCs) offered by Google apply to information sent from there to other countries. You can also complain to your local data protection authority.
+In the European Economic Area, the United Kingdom and Switzerland, the legal basis is consent for usage statistics, performance of a contract for purchase information and for the friends and league features you turn on, and the legitimate interest of keeping the server safe for connection records. Safeguards such as the standard contractual clauses (SCCs) offered by each company apply to information sent from there to other countries. You can also complain to your local data protection authority.
 
 The developer does not sell personal information or share it for targeted advertising.
 
@@ -218,9 +272,7 @@ Everything sent to and from the server is encrypted. The app cannot read the dat
 
 ## Children
 
-Streak with Friends and Weekly League are for people aged 14 and over. The developer does not knowingly collect personal information from children (under 13 in the United States, under 14 in South Korea, or the age set by law where you live). If you believe a child's information was collected, please get in touch and it will be deleted right away.
-
-The rest of the app sends no information off your phone.
+Streaks with friends and the Weekly league are for people aged 14 and over. The developer does not knowingly collect personal information from children (under 13 in the United States, under 14 in South Korea, or the age set by law where you live). If you believe a child's information was collected, please get in touch and it will be deleted right away.
 
 ## Changes
 
