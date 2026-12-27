@@ -50,7 +50,7 @@
 
 어떤 기능이 쓰이는지 알고 앱을 고치기 위해, 앱은 익명 사용 통계를 인터넷으로 PostHog(PostHog, Inc., 미국 서버)에 보냅니다.
 
-- 보내는 것: 연 화면의 이름, 한 동작(가입과 사용 방법을 어디까지 봤는지, 보낸 것의 종류와 장수, 고른 배달 친구와 꾸밈, 뽑힌 길의 이름, 간식을 준 것, 이용권 화면을 본 것과 구매의 시작·완료·취소·실패·복원, 신고나 차단을 한 것 같은 것), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
+- 보내는 것: 연 화면의 이름, 한 동작(가입을 어디까지 했는지, 보낸 것의 종류와 장수, 고른 배달 친구와 꾸밈, 뽑힌 길의 이름, 간식을 준 것, 이용권 화면을 본 것과 구매의 시작·완료·취소·실패·복원, 신고나 차단을 한 것 같은 것), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
 - 보내지 않는 것: 이름, 편지와 쪽지의 글, 사진, 목소리, 누구에게 보냈는지, 계정 번호, 광고 식별자(IDFA)
 - IP 주소로 지역을 알아내지 않도록 설정했습니다. 다만 인터넷 연결의 특성상 PostHog가 접속할 때의 IP 주소를 받습니다.
 - 서버도 도착한 수, 웹에서 오는 모습을 본 수 같은 것을 셉니다. 한 번마다 새로 만든 값으로 보내므로 누구의 것인지 알 수 없습니다.
@@ -200,7 +200,7 @@ People without the app can open a link to watch something on its way or to write
 
 To learn which features are used and improve the app, it sends anonymous usage statistics over the internet to PostHog (PostHog, Inc., servers in the United States).
 
-- What is sent: the names of screens you open; actions you take (such as how far you got in signing up and the guide, the kind of thing you sent and its number of pages, the courier and decorations you chose, the name of the road, giving a snack, viewing the pass screen and starting, completing, canceling, failing or restoring a purchase, and the fact that you reported or blocked someone); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
+- What is sent: the names of screens you open; actions you take (such as how far you got in signing up, the kind of thing you sent and its number of pages, the courier and decorations you chose, the name of the road, giving a snack, viewing the pass screen and starting, completing, canceling, failing or restoring a purchase, and the fact that you reported or blocked someone); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
 - What is never sent: names, the words of letters and notes, photos, voice recordings, who you sent something to, your account number, and the advertising identifier (IDFA).
 - The app is set not to work out your region from your IP address. As with any internet connection, PostHog still receives the IP address you connect from.
 - The server also counts things such as how many items arrived and how often a journey was watched on the web. Each count uses a new random value, so it cannot be linked to anyone.

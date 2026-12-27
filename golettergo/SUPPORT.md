@@ -8,7 +8,7 @@
 ## 이용권
 
 **앱을 쓰려면 이용권이 있어야 하나요?**
-네. 가입하고 사용 방법을 보는 데까지는 누구나 할 수 있고, 그다음부터는 이용권이 필요해요. 값은 이용권 화면에 나라에 맞게 보여요. 광고는 없고, 편지지나 배달 친구를 따로 팔지도 않아요.
+네. 소개를 보고 가입하는 데까지는 누구나 할 수 있고, 그다음부터는 이용권이 필요해요. 값은 이용권 화면에 나라에 맞게 보여요. 광고는 없고, 편지지나 배달 친구를 따로 팔지도 않아요.
 
 **받는 친구도 이용권이 있어야 하나요?**
 오는 모습은 앱이 없어도 링크로 볼 수 있어요. 도착한 것을 앱에서 열어 보려면 친구도 이용권이 필요해요. 여럿이 함께 보내기와 내 우체통에 글을 적는 것은 앱도 이용권도 없이 할 수 있어요.
@@ -91,7 +91,7 @@ In Go Letter Go, a courier carries your letters, photos, voice notes and little 
 ## Passes
 
 **Do I need a pass to use the app?**
-Yes. Anyone can sign up and see how it works. After that you need a pass. Prices are shown on the pass screen in your local currency. There are no ads, and letter papers and couriers are not sold separately.
+Yes. Anyone can see the introduction and sign up. After that you need a pass. Prices are shown on the pass screen in your local currency. There are no ads, and letter papers and couriers are not sold separately.
 
 **Does the person I send to need a pass too?**
 They can watch the journey from a link without the app. To open what arrived in the app, they need a pass as well. Writing a line for a group letter or a mailbox takes neither the app nor a pass.
