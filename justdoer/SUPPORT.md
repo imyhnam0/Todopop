@@ -70,6 +70,8 @@ iCloud를 쓰지 않으면 쓰던 휴대폰의 **설정 > 기록 보관하기**�
 **iCloud에 저장되지 않아요.**
 아이폰의 설정에서 맨 위의 내 이름을 눌러 iCloud를 쓰고 있는지, 남은 자리가 있는지 확인해 주세요. 앱을 나갈 때 저장하니 그때 인터넷에 연결되어 있어야 해요. 못 했으면 다음에 앱을 열 때 다시 해요.
 
+계속 저장하지 못하면 홈 화면의 퀘스트 위에 알려 드려요. 누르면 까닭을 볼 수 있어요. 자리가 없는 동안에는 글과 사진을 뺀 캐릭터의 기록만 저장하니, 글과 사진은 **설정 > 기록 보관하기**에서 파일로 만들어 두세요.
+
 **걷기, 운동, 잠 퀘스트가 저절로 확인되지 않아요.**
 앱의 **설정 > 건강 앱 연결**을 켜 주세요. 이미 켜져 있으면 건강 앱에서 이 앱이 기록을 읽을 수 있게 되어 있는지 확인해 주세요. 직접 체크해도 괜찮아요.
 
@@ -89,7 +91,7 @@ iCloud를 쓰지 않으면 쓰던 휴대폰의 **설정 > 기록 보관하기**�
 앱의 **설정 > 사용 통계 보내기**를 끄면 돼요.
 
 **내 기록을 지우고 싶어요.**
-적은 글과 사진은 기록 탭의 **내가 남긴 것**에서 하나씩 지울 수 있어요. 앱을 지우면 휴대폰의 기록이 모두 지워져요. iCloud의 기록은 다시 이어서 할 수 있게 남아 있어요. 그것까지 지우려면 앱을 지우기 전에 **설정 > iCloud에 저절로 저장**을 꺼 주세요. 이미 지웠으면 아이폰의 설정에서 맨 위의 내 이름과 iCloud를 차례로 누르고, 저장 공간을 관리하는 화면에서 이 앱의 데이터를 지우세요.
+적은 글과 사진은 기록 탭의 **내가 남긴 것**에서 하나씩 지울 수 있어요. 앱을 지우면 휴대폰의 기록이 모두 지워져요. iCloud의 기록은 다시 이어서 할 수 있게 남아 있어요. 그것까지 지우려면 앱을 지우기 전에 **설정 > iCloud에 저절로 저장**을 꺼 주세요. 이미 지웠으면 아이폰의 설정에서 맨 위의 내 이름과 iCloud를 차례로 누르고, 저장 공간을 관리하는 화면에서 이 앱의 데이터를 지우세요. 거기에 이 앱이 보이지 않으면 앱을 다시 설치해 그 기록으로 이어서 한 뒤 저장을 꺼 주세요.
 
 ## 문의
 
@@ -169,6 +171,8 @@ Either way, the records on the new phone are replaced. Your friends and your pla
 **My records aren't being saved to iCloud.**
 In the iPhone's Settings, tap your name and check that iCloud is in use and has space left. The app saves when you leave it, so it needs an internet connection at that moment. If it couldn't, it tries again the next time you open the app.
 
+If saving keeps failing, the app tells you above your quests on the home screen. Tap the message to see why. While iCloud is full, only your character's record is saved, without notes and photos, so keep those in a file with **Settings > Back up my progress**.
+
 **Walking, exercise or sleep quests aren't checked for me.**
 In the app, turn on **Settings > Connect the Health app**. If it is already on, check that JustDoer is allowed to read your data in the Health app. You can also check these quests off yourself.
 
@@ -188,7 +192,7 @@ The app follows your iPhone's language and speaks 33 of them. You can also set a
 Turn off **Settings > Share usage stats** in the app.
 
 **How do I delete my data?**
-Delete a note or photo in the Records tab, under **My keepsakes**. Deleting the app deletes the records on your phone. Those in iCloud stay so that you can continue later. To delete them too, turn off **Settings > Auto-save to iCloud** before you delete the app. If you have already deleted it, open the iPhone's Settings, tap your name and then iCloud, and delete this app's data on the screen where you manage storage.
+Delete a note or photo in the Records tab, under **My keepsakes**. Deleting the app deletes the records on your phone. Those in iCloud stay so that you can continue later. To delete them too, turn off **Settings > Auto-save to iCloud** before you delete the app. If you have already deleted it, open the iPhone's Settings, tap your name and then iCloud, and delete this app's data on the screen where you manage storage. If the app isn't listed there, install it again, continue with that record, and then turn off saving.
 
 ## Contact
 

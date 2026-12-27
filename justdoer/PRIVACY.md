@@ -26,6 +26,7 @@
 
 - 저장하는 것: 위에 적은 기록(적은 글과 사진 포함), 저장한 때, 친구와 리그를 쓰는 경우 그 자리를 새 휴대폰으로 옮기는 데 쓰는 무작위 열쇠
 - 저장하지 않는 것: 건강 앱에서 읽은 것과 건강 앱으로 확인했다는 사실. 건강 앱으로 확인한 퀘스트는 직접 체크한 것으로 바꿔 저장하고, 걸음 수의 합은 뺍니다.
+- iCloud에 남은 자리가 없을 때: 적은 글과 사진, 지어 준 이름을 빼고 캐릭터의 기록(레벨, 코인, 물건, 언제 어떤 퀘스트를 했는지)만 작게 줄여 저장합니다. 자리가 생기면 전부 저장하고 이것은 지웁니다.
 - 볼 수 있는 사람: 본인뿐입니다. 본인의 Apple 계정에 딸린 비공개 공간이라 개발자는 볼 수 없습니다. 저장한 것은 Apple이 관리하며 Apple의 개인정보 처리방침이 적용됩니다.
 
 **끄는 방법:** 앱의 설정에서 'iCloud에 저절로 저장'을 끄면 더 저장하지 않고, 이 휴대폰이 저장한 것을 iCloud에서 지웁니다. 꺼도 앱의 모든 기능을 그대로 쓸 수 있습니다.
@@ -115,7 +116,7 @@
 ## 보관과 삭제
 
 - **휴대폰의 기록:** 직접 지우거나 앱을 지울 때까지 남습니다. 적은 글과 찍은 사진은 기록 탭의 '내가 남긴 것'에서 하나씩 지울 수 있고, 앱을 지우면 모든 기록이 휴대폰에서 지워집니다.
-- **iCloud의 기록:** 앱의 설정에서 'iCloud에 저절로 저장'을 끄면 지워집니다. 앱만 지우면 다시 설치했을 때 이어서 할 수 있게 iCloud에 남습니다. 이미 앱을 지웠으면 아이폰의 설정에서 맨 위의 내 이름과 iCloud를 차례로 누르고, 저장 공간을 관리하는 화면에서 이 앱의 데이터를 지울 수 있습니다.
+- **iCloud의 기록:** 앱의 설정에서 'iCloud에 저절로 저장'을 끄면 지워집니다. 앱만 지우면 다시 설치했을 때 이어서 할 수 있게 iCloud에 남습니다. 이미 앱을 지웠으면 아이폰의 설정에서 맨 위의 내 이름과 iCloud를 차례로 누르고, 저장 공간을 관리하는 화면에서 이 앱의 데이터를 지울 수 있습니다. 자리가 없어서 캐릭터의 기록만 저장한 경우에는 그 화면에 보이지 않을 수 있습니다. 그때는 앱을 다시 설치해 그 기록으로 이어서 한 뒤 'iCloud에 저절로 저장'을 꺼 주세요.
 - **친구와 함께 잇기:** 친구 화면 맨 아래의 '친구 기능 끄기'를 누르면 서버에 있는 것을 바로 지웁니다. 친구 한 명과만 그만 이을 수도 있습니다.
 - **주간 리그:** 설정의 '주간 리그'를 끄면 서버에 있는 내 자리를 바로 지웁니다.
 - **계정:** 두 기능을 모두 끄면 계정 번호까지 지웁니다.
@@ -181,6 +182,7 @@ So that you can continue after losing or changing your phone, the app also saves
 
 - What is saved: the records above (including your notes and photos), when they were saved, and, if you use friends or the league, a random key that moves your place to a new phone.
 - What is not saved: anything read from the Health app, or the fact that a quest was checked with it. Quests checked with Health are saved as if you had checked them off yourself, and your step total is left out.
+- When your iCloud is full: only your character's record (level, coins, items, and which quests you did and when) is saved, in a much smaller form and without your notes, photos or the names you gave. Once there is space, everything is saved again and this copy is deleted.
 - Who can see it: only you. It is kept in a private space that belongs to your Apple Account, and the developer cannot see it. Apple manages what is saved there, under Apple's privacy policy.
 
 **How to turn it off:** turn off "Auto-save to iCloud" in the app's settings. Nothing more is saved, and what this phone saved is deleted from iCloud. Every feature keeps working.
@@ -270,7 +272,7 @@ These leave your phone only when you choose to send them:
 ## Keeping and deleting information
 
 - **Records on your phone** stay until you delete them or the app. You can delete a note or photo in the Records tab, under "My keepsakes". Deleting the app deletes everything from your phone.
-- **Records in iCloud** are deleted when you turn off "Auto-save to iCloud" in the app's settings. If you only delete the app, they stay in iCloud so that you can continue after installing it again. If you have already deleted the app, open the iPhone's Settings, tap your name and then iCloud, and delete this app's data on the screen where you manage storage.
+- **Records in iCloud** are deleted when you turn off "Auto-save to iCloud" in the app's settings. If you only delete the app, they stay in iCloud so that you can continue after installing it again. If you have already deleted the app, open the iPhone's Settings, tap your name and then iCloud, and delete this app's data on the screen where you manage storage. If only your character's record was saved because iCloud was full, it may not be listed there. In that case, install the app again, continue with that record, and then turn off "Auto-save to iCloud".
 - **Streaks with friends:** tap "Turn off friends" at the bottom of the friends screen, and what is on the server is deleted right away. You can also stop with a single friend.
 - **Weekly league:** turn off "Weekly league" in Settings, and your place on the server is deleted right away.
 - **Account:** when both are off, the account number is deleted too.
