@@ -11,7 +11,12 @@
 네. 캐릭터를 만들고 처음 할 퀘스트를 고르는 데까지는 누구나 해 볼 수 있고, 그다음부터는 이용권이 필요해요. 값은 이용권 화면에 나라에 맞게 보여요. 광고는 없고, 코인을 따로 팔지도 않아요.
 
 **연간, 월간, 평생은 무엇이 다른가요?**
-쓸 수 있는 기능은 모두 같아요. 연간과 월간은 해지할 때까지 자동으로 갱신되는 구독이고, 평생 이용권은 한 번만 결제해요.
+쓸 수 있는 기능은 모두 같아요. 연간과 월간은 해지할 때까지 자동으로 갱신되는 구독이고, 평생 이용권은 한 번만 결제해요. 연간 이용권은 처음 한 번 7일 동안 무료예요.
+
+**무료 체험은 어떻게 되나요?**
+연간 이용권을 처음 시작하면 7일 동안 무료로 쓸 수 있어요. 체험은 한 사람이 한 번만 할 수 있어요. 첫 결제 이틀 전에 알림과 홈 화면으로 알려 드려요.
+
+무료 기간이 끝나기 24시간 전까지 해지하면 돈이 나가지 않아요. 해지해도 7일이 끝날 때까지는 계속 쓸 수 있어요. 해지하지 않으면 무료 기간이 끝날 때 연간 이용권 값이 결제돼요. 사는 곳에 따라서는 Apple이 결제하기 전에 한 번 더 동의를 물어요. 첫 결제일은 앱의 **설정 > 이용권**에서 볼 수 있어요.
 
 **구독하다가 평생 이용권으로 바꾸고 싶어요.**
 앱의 **설정 > 평생 이용권으로 바꾸기**를 누르세요. 쓰던 구독은 저절로 멈추지 않아요. 산 뒤에 앱이 구독을 해지하는 화면을 열어 드리니, 거기서 꼭 해지해 주세요.
@@ -55,7 +60,9 @@
 기록 탭의 **친구와 함께 잇기**를 켜고 **초대하기**에서 만든 코드를 친구에게 보내세요. 코드 하나는 사흘 안에 한 사람이 쓸 수 있으니, 여러 친구를 부를 때는 친구마다 새 코드를 만들어 보내세요. 친구는 다섯 명까지 이을 수 있어요. 둘 다 하나라도 한 날만 이어져요.
 
 **주간 리그는 무엇인가요?**
-한 주 동안 퀘스트로 모은 별을 비슷한 사람들과 겨뤄요. 퀘스트를 한 날이 7일이 되면 **설정 > 주간 리그**에서 켤 수 있고, 다음 월요일 새벽 4시부터 시작해요. 다른 사람에게는 앱이 지어 준 이름과 캐릭터의 모습, 별의 수만 보여요.
+한 주 동안 퀘스트로 별을 모아 골목에서 왕궁까지 올라가요. 지난주의 나, 그리고 같은 방에 모인 사람들과 겨뤄요. 사람이 적은 방에서는 등수가 아니라 모은 별의 수로 올라가니 혼자여도 올라갈 수 있어요.
+
+퀘스트를 한 날이 7일이 되면 **설정 > 주간 리그**에서 켤 수 있고, 다음 월요일 새벽 4시부터 시작해요. 다른 사람에게는 앱이 지어 준 이름과 캐릭터의 모습, 별의 수만 보여요.
 
 **서버에 있는 내 정보와 계정을 지우고 싶어요.**
 친구 화면 맨 아래의 **친구 기능 끄기**와 **설정 > 주간 리그**에서 두 기능을 끄면 바로 지워져요. 둘 다 끄면 계정까지 지워져요. 앱을 지우기 전에 먼저 꺼 주세요.
@@ -112,7 +119,12 @@ JustDoer is a game where a pixel character in a fantasy world grows when you do 
 Yes. Anyone can make a character and choose the first quests. After that you need a pass. Prices are shown on the pass screen in your local currency. There are no ads, and coins are never sold.
 
 **How do the yearly, monthly and lifetime passes differ?**
-They unlock the same features. The yearly and monthly passes are subscriptions that renew automatically until you cancel. The lifetime pass is paid once.
+They unlock the same features. The yearly and monthly passes are subscriptions that renew automatically until you cancel. The lifetime pass is paid once. The yearly pass is free for the first 7 days, once per person.
+
+**How does the free trial work?**
+When you start the yearly pass for the first time, the first 7 days are free. Each person gets one trial. Two days before the first payment, the app reminds you with a notification and a line on the home screen.
+
+Cancel at least 24 hours before the trial ends and you won't be charged. You can keep using the app until the 7 days are over, even after you cancel. If you don't cancel, the yearly price is charged when the trial ends. In some countries, Apple asks you to agree once more before that payment. The date of the first payment is shown in the app under **Settings > Pass**.
 
 **I'm subscribed and want the lifetime pass instead.**
 In the app, tap **Settings > Switch to lifetime pass**. Your subscription does not stop by itself. After the purchase the app opens the page where you can cancel it, so please cancel it there.
@@ -156,7 +168,9 @@ As a stat goes up a stage, its quests ask for a little more. If it is too much, 
 In the Records tab, turn on **Streaks with friends** and send a friend the code from **Invite**. Each code works for one person within three days, so make a new one for each friend you invite. You can connect up to five friends. The shared streak goes on only when both of you complete at least one quest that day.
 
 **What is the weekly league?**
-You compare the stars you earn from quests in a week with people at a similar level. After seven days with a quest done, you can turn it on in **Settings > Weekly league**. It starts the next Monday at 4 a.m. Others see only a name made up by the app, your character's look and your stars.
+You collect stars from quests for a week and climb from the alley to the palace. You race last week's you and whoever is in the same room. In a room with few people, you move up by the number of stars instead of by rank, so you can climb even on your own.
+
+After seven days with a quest done, you can turn it on in **Settings > Weekly league**. It starts the next Monday at 4 a.m. Others see only a name made up by the app, your character's look and your stars.
 
 **How do I delete my account and what is on the server?**
 Tap **Turn off friends** at the bottom of the friends screen, and turn off **Settings > Weekly league**. It is deleted right away, and when both are off your account is deleted too. Please do this before you delete the app.
