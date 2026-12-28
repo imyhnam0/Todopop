@@ -95,7 +95,7 @@ iCloud를 쓰지 않으면 쓰던 휴대폰의 **설정 > 기록 보관하기**�
 앱은 휴대폰의 언어를 따라가요. 서른세 가지 말을 해요. 휴대폰의 **설정 > 앱 > 그냥 하는 거지 > 언어**에서 이 앱만 다른 언어로 바꿀 수도 있어요.
 
 **사용 통계를 보내고 싶지 않아요.**
-앱의 **설정 > 사용 통계 보내기**를 끄면 돼요.
+앱의 **설정 > 약관 및 정책 > 사용 통계 보내기**를 끄면 돼요.
 
 **내 기록을 지우고 싶어요.**
 적은 글과 사진은 기록 탭의 **내가 남긴 것**에서 하나씩 지울 수 있어요. 앱을 지우면 휴대폰의 기록이 모두 지워져요. iCloud의 기록은 다시 이어서 할 수 있게 남아 있어요. 그것까지 지우려면 앱을 지우기 전에 **설정 > iCloud에 저절로 저장**을 꺼 주세요. 이미 지웠으면 아이폰의 설정에서 맨 위의 내 이름과 iCloud를 차례로 누르고, 저장 공간을 관리하는 화면에서 이 앱의 데이터를 지우세요. 거기에 이 앱이 보이지 않으면 앱을 다시 설치해 그 기록으로 이어서 한 뒤 저장을 꺼 주세요.
@@ -203,7 +203,7 @@ Touch and hold an empty spot on the Home Screen, tap **Edit > Add Widget**, and 
 The app follows your iPhone's language and speaks 33 of them. You can also set a different language just for this app in your iPhone's **Settings > Apps > JustDoer > Language**.
 
 **I don't want to share usage statistics.**
-Turn off **Settings > Share usage stats** in the app.
+Turn off **Settings > Terms & Policies > Share usage stats** in the app.
 
 **How do I delete my data?**
 Delete a note or photo in the Records tab, under **My keepsakes**. Deleting the app deletes the records on your phone. Those in iCloud stay so that you can continue later. To delete them too, turn off **Settings > Auto-save to iCloud** before you delete the app. If you have already deleted it, open the iPhone's Settings, tap your name and then iCloud, and delete this app's data on the screen where you manage storage. If the app isn't listed there, install it again, continue with that record, and then turn off saving.
