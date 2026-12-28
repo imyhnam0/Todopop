@@ -8,16 +8,22 @@
 ## 이용권
 
 **앱을 쓰려면 이용권이 있어야 하나요?**
-네. 소개를 보고 가입하는 데까지는 누구나 할 수 있고, 그다음부터는 이용권이 필요해요. 값은 이용권 화면에 나라에 맞게 보여요. 광고는 없고, 편지지나 배달 친구를 따로 팔지도 않아요.
+아니요. 받고 열어 보는 것은 언제나 무료이고, 보내는 것도 한 달에 5통까지 무료예요. 이용권이 있으면 한 달 횟수 제한 없이 보낼 수 있어요. 값은 이용권 화면에 나라에 맞게 보여요. 광고는 없고, 편지지나 배달 친구를 따로 팔지도 않아요.
+
+**무엇을 1통으로 세나요?**
+편지, 사진, 목소리, 선물, 질문을 하나 보낼 때마다 1통이에요. 답장과 링크로 보낸 것, 나에게 보낸 것도 같아요. 여럿이 함께 보내기는 만든 사람만 1통이에요. 받은 질문에 답하기, 내 우체통 만들기, 친구의 우체통이나 함께 보내기에 글을 적는 것은 세지 않아요. 부치고 10분 안에 다시 부르면 그 1통은 다시 생겨요.
+
+**이번 달에 다 보냈어요. 언제 다시 보낼 수 있나요?**
+매달 1일에 다시 5통이 생겨요. 남은 것은 다음 달로 넘어가지 않아요. 쓰던 것은 초안에 남아 있어서 그때 이어서 보낼 수 있어요. 몇 통 남았는지는 보낼 것을 고르는 화면과 앱의 **설정 > 이용권**에서 볼 수 있어요.
 
 **받는 친구도 이용권이 있어야 하나요?**
-오는 모습은 앱이 없어도 링크로 볼 수 있어요. 도착한 것을 앱에서 열어 보려면 친구도 이용권이 필요해요. 여럿이 함께 보내기와 내 우체통에 글을 적는 것은 앱도 이용권도 없이 할 수 있어요.
+아니요. 도착한 것은 앱에서 무료로 열어 볼 수 있어요. 오는 모습은 앱이 없어도 링크로 볼 수 있고, 여럿이 함께 보내기와 내 우체통에 글을 적는 것도 앱 없이 할 수 있어요. 이용권은 산 사람에게만 적용돼서, 친구가 보내는 것은 친구의 5통에서 세요.
 
 **연간, 월간, 평생은 무엇이 다른가요?**
-쓸 수 있는 기능은 모두 같아요. 연간과 월간은 해지할 때까지 자동으로 갱신되는 구독이고, 평생 이용권은 한 번만 결제해요. 구독 중에 평생 이용권을 사면 남은 구독은 직접 해지해 주세요.
+하는 일은 모두 같아요. 연간과 월간은 해지할 때까지 자동으로 갱신되는 구독이고, 평생 이용권은 한 번만 결제해요. 구독 중에 평생 이용권을 사면 남은 구독은 직접 해지해 주세요.
 
 **구독은 어떻게 해지하나요?**
-휴대폰의 **설정 > 맨 위의 내 이름 > 구독 > 편지가 간다 > 구독 취소**에서 해지해요. 앱의 **설정 > 이용권**에서도 열려요. 해지해도 이미 결제한 기간이 끝날 때까지는 계속 쓸 수 있어요. 앱을 지우거나 탈퇴하는 것만으로는 해지되지 않아요.
+휴대폰의 **설정 > 맨 위의 내 이름 > 구독 > 편지가 간다 > 구독 취소**에서 해지해요. 앱의 **설정 > 이용권 > 구독 관리와 해지**에서도 열려요. 해지해도 이미 결제한 기간이 끝날 때까지는 이용권이 이어져요. 앱을 지우거나 탈퇴하는 것만으로는 해지되지 않아요.
 
 **환불받고 싶어요.**
 결제와 환불은 Apple이 처리해요. [reportaproblem.apple.com](https://reportaproblem.apple.com)에서 ‘편지가 간다’ 앱을 골라 요청해 주세요.
@@ -26,7 +32,7 @@
 이용권을 산 Apple 계정으로 App Store에 로그인한 뒤, 이용권 화면의 **구매 복원**을 눌러 주세요.
 
 **이용권이 끝나면 받은 편지는 어떻게 되나요?**
-그대로 있어요. 이용권을 다시 시작하면 바로 열어 볼 수 있어요.
+그대로 있고, 언제든 열어 볼 수 있어요. 보내는 것은 다시 한 달에 5통까지 무료예요.
 
 ## 자주 묻는 질문
 
@@ -91,16 +97,22 @@ In Go Letter Go, a courier carries your letters, photos, voice notes and little 
 ## Passes
 
 **Do I need a pass to use the app?**
-Yes. Anyone can see the introduction and sign up. After that you need a pass. Prices are shown on the pass screen in your local currency. There are no ads, and letter papers and couriers are not sold separately.
+No. Receiving and opening is always free, and you can send up to 5 things a month for free. With a pass, there is no monthly limit on sending. Prices are shown on the pass screen in your local currency. There are no ads, and letter papers and couriers are not sold separately.
+
+**What counts toward the 5?**
+Each letter, photo, voice note, gift or question you send counts as one, and so do replies, things sent by link and things sent to yourself. A group letter counts as one, only for the person who creates it. Answering a question, creating your mailbox, and writing in a friend's mailbox or a group letter do not count. If you call something back within 10 minutes of posting, it is given back to you.
+
+**I've used up this month's 5. When can I send again?**
+You get 5 more on the 1st of each month. What is left does not carry over. Anything you were writing stays in your drafts, so you can send it then. You can see how many are left on the screen where you choose what to send, and in the app under **Settings > Pass**.
 
 **Does the person I send to need a pass too?**
-They can watch the journey from a link without the app. To open what arrived in the app, they need a pass as well. Writing a line for a group letter or a mailbox takes neither the app nor a pass.
+No. They can open what arrives in the app for free. They can also watch the journey from a link, or write in a group letter or a mailbox, without the app. A pass applies only to the person who bought it, so what your friend sends counts toward your friend's own 5.
 
 **How do the yearly, monthly and lifetime passes differ?**
-They unlock the same features. The yearly and monthly passes are subscriptions that renew automatically until you cancel. The lifetime pass is paid once. If you buy it while subscribed, please cancel the remaining subscription yourself.
+They all do the same thing. The yearly and monthly passes are subscriptions that renew automatically until you cancel. The lifetime pass is paid once. If you buy it while subscribed, please cancel the remaining subscription yourself.
 
 **How do I cancel?**
-On your iPhone, go to **Settings > your name > Subscriptions > Go Letter Go > Cancel Subscription**. You can also open it from the app: **Settings > Pass**. You can keep using the app until the period you paid for ends. Deleting the app or your account does not cancel a subscription.
+On your iPhone, go to **Settings > your name > Subscriptions > Go Letter Go > Cancel Subscription**. You can also open it from the app: **Settings > Pass > Manage or cancel subscription**. Your pass stays active until the period you paid for ends. Deleting the app or your account does not cancel a subscription.
 
 **How do I get a refund?**
 Apple handles payments and refunds. Choose Go Letter Go at [reportaproblem.apple.com](https://reportaproblem.apple.com) and send a request.
@@ -109,7 +121,7 @@ Apple handles payments and refunds. Choose Go Letter Go at [reportaproblem.apple
 Sign in to the App Store with the Apple Account you bought it with, then tap **Restore purchases** on the pass screen.
 
 **What happens to my letters when my pass ends?**
-They stay where they are. Start a pass again and you can open them right away.
+They stay where they are, and you can open them any time. You can still send up to 5 things a month for free.
 
 ## Common questions
 

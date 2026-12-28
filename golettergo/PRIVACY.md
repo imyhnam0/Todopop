@@ -1,6 +1,6 @@
 # 편지가 간다 개인정보 처리방침
 
-시행일: 2026년 12월 27일
+시행일: 2026년 12월 28일
 
 편지가 간다(일본에서는 手紙がゆく, 그 밖의 나라에서는 Go Letter Go) 앱은 Yunhyung Nam(이하 '개발자')이 만든 앱으로, 편지와 사진, 목소리, 작은 선물을 배달 친구에게 맡기면 두 사람이 오는 길을 함께 지켜볼 수 있습니다. 이 문서는 앱과 웹페이지를 쓸 때 정보가 어떻게 다뤄지는지 설명합니다.
 
@@ -21,7 +21,7 @@
 | 앞마당, 받은 선물과 우표 | 꾸미기 | 앞마당은 연결된 친구에게 | 탈퇴하면 |
 | 알림을 보내는 기기 주소(푸시 토큰), 운영체제와 앱의 버전, 언어, 시간대, 마지막으로 앱을 연 때 | 알림, 밤에는 알림을 미루기, 화면의 시각과 언어 | 보이지 않음 | 로그아웃하거나 탈퇴하면. 오래 열지 않은 기기는 저절로 |
 | 이용권의 종류와 끝나는 날 | 이용권 확인 | 보이지 않음 | 탈퇴하면 |
-| 약관에 동의한 때, 알림 설정, 오늘 보낸 횟수 | 동의 확인, 지나친 전송 막기 | 보이지 않음 | 탈퇴하면 |
+| 약관에 동의한 때, 알림 설정, 오늘과 이번 달에 보낸 횟수 | 동의 확인, 지나친 전송 막기, 무료로 보낼 수 있는 수 세기 | 보이지 않음 | 탈퇴하면 |
 
 - Apple이나 Google로 로그인할 때 이메일과 프로필 사진은 저장하지 않습니다. 그때 알려 주는 이름은 이름 칸에 미리 적어 두는 데만 쓰고, 직접 고칠 수 있습니다.
 - 사진은 찍은 곳과 때, 기종 정보를 휴대폰과 서버에서 두 번 지운 뒤 저장합니다.
@@ -50,7 +50,7 @@
 
 어떤 기능이 쓰이는지 알고 앱을 고치기 위해, 앱은 익명 사용 통계를 인터넷으로 PostHog(PostHog, Inc., 미국 서버)에 보냅니다.
 
-- 보내는 것: 연 화면의 이름, 한 동작(가입을 어디까지 했는지, 보낸 것의 종류와 장수, 고른 배달 친구와 꾸밈, 뽑힌 길의 이름, 간식을 준 것, 이용권 화면을 본 것과 구매의 시작·완료·취소·실패·복원, 신고나 차단을 한 것 같은 것), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
+- 보내는 것: 연 화면의 이름, 한 동작(가입을 어디까지 했는지, 보낸 것의 종류와 장수, 고른 배달 친구와 꾸밈, 뽑힌 길의 이름, 간식을 준 것, 이번 달에 무료로 보낼 수 있는 남은 수, 이용권 화면을 본 것과 구매의 시작·완료·취소·실패·복원, 신고나 차단을 한 것 같은 것), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
 - 보내지 않는 것: 이름, 편지와 쪽지의 글, 사진, 목소리, 누구에게 보냈는지, 계정 번호, 광고 식별자(IDFA)
 - IP 주소로 지역을 알아내지 않도록 설정했습니다. 다만 인터넷 연결의 특성상 PostHog가 접속할 때의 IP 주소를 받습니다.
 - 서버도 도착한 수, 웹에서 오는 모습을 본 수 같은 것을 셉니다. 한 번마다 새로 만든 값으로 보내므로 누구의 것인지 알 수 없습니다.
@@ -150,7 +150,7 @@ Yunhyung Nam · 123imyhnam123@gmail.com
 
 # Go Letter Go Privacy Policy
 
-Effective date: December 27, 2026
+Effective date: December 28, 2026
 
 Go Letter Go (편지가 간다 in Korea, 手紙がゆく in Japan) is an app made by Yunhyung Nam ("the developer"). You hand a letter, a photo, your voice or a little gift to a courier, and both of you can watch it travel. This policy explains what happens to your information when you use the app and its web pages.
 
@@ -171,7 +171,7 @@ Go Letter Go (편지가 간다 in Korea, 手紙がゆく in Japan) is an app mad
 | Your yard, the gifts and stamps you received | decorating | connected friends can see your yard | when you delete your account |
 | Device address for notifications (push token), system and app version, language, time zone, when you last opened the app | notifications, holding them back at night, dates and language | no one | when you sign out or delete your account; devices not used for a long time are removed automatically |
 | The kind of pass you have and when it ends | checking your pass | no one | when you delete your account |
-| When you agreed to the terms, notification settings, how many you sent today | recording consent and preventing excessive sending | no one | when you delete your account |
+| When you agreed to the terms, notification settings, how many you sent today and this month | recording consent, preventing excessive sending, and counting what you can send for free | no one | when you delete your account |
 
 - When you sign in with Apple or Google, your email address and profile picture are not stored. The name they provide is only used to fill in the name field, and you can change it.
 - Where and when a photo was taken and the camera model are removed twice, on your phone and on the server, before the photo is stored.
@@ -200,7 +200,7 @@ People without the app can open a link to watch something on its way or to write
 
 To learn which features are used and improve the app, it sends anonymous usage statistics over the internet to PostHog (PostHog, Inc., servers in the United States).
 
-- What is sent: the names of screens you open; actions you take (such as how far you got in signing up, the kind of thing you sent and its number of pages, the courier and decorations you chose, the name of the road, giving a snack, viewing the pass screen and starting, completing, canceling, failing or restoring a purchase, and the fact that you reported or blocked someone); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
+- What is sent: the names of screens you open; actions you take (such as how far you got in signing up, the kind of thing you sent and its number of pages, the courier and decorations you chose, the name of the road, giving a snack, how many you can still send for free this month, viewing the pass screen and starting, completing, canceling, failing or restoring a purchase, and the fact that you reported or blocked someone); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
 - What is never sent: names, the words of letters and notes, photos, voice recordings, who you sent something to, your account number, and the advertising identifier (IDFA).
 - The app is set not to work out your region from your IP address. As with any internet connection, PostHog still receives the IP address you connect from.
 - The server also counts things such as how many items arrived and how often a journey was watched on the web. Each count uses a new random value, so it cannot be linked to anyone.

@@ -1,6 +1,6 @@
 # 편지가 간다 이용약관
 
-시행일: 2026년 12월 27일
+시행일: 2026년 12월 28일
 
 ## 1. 이 약관
 
@@ -25,12 +25,16 @@
 
 ## 5. 이용권
 
-- 앱을 쓰려면 이용권이 필요합니다. 보내는 것도, 받은 것을 앱에서 여는 것도 마찬가지입니다. 링크로 오는 모습을 보는 것과, 함께 보내기나 내 우체통에 글을 적는 것은 이용권 없이도 할 수 있습니다.
-- 이용권은 연간 구독, 월간 구독, 평생 세 가지이고 쓸 수 있는 기능은 모두 같습니다. 값과 기간은 사기 전에 이용권 화면에 나옵니다.
-- 결제는 이용자의 Apple 계정으로 합니다. **연간과 월간 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 기간만큼 자동으로 갱신되고 결제됩니다.** 해지는 휴대폰의 설정 > 맨 위의 내 이름 > 구독에서 하며, 해지해도 이미 결제한 기간이 끝날 때까지 쓸 수 있습니다. 앱을 지우거나 탈퇴하는 것만으로는 해지되지 않습니다.
-- 평생 이용권은 한 번만 결제하고, 서비스를 제공하는 동안 계속 쓸 수 있습니다. 구독 중에 사면 남은 구독은 직접 해지해 주세요.
+- 앱은 이용권 없이도 쓸 수 있습니다. 받는 것, 받은 것을 여는 것, 오는 모습을 보는 것에는 이용권이 필요하지 않습니다.
+- 이용권이 없으면 한 달에 정해진 수까지 무료로 보낼 수 있습니다. 지금은 5통이고, '무엇을 보낼까요?' 화면과 설정에서 남은 수를 볼 수 있습니다. 매달 1일에 새로 시작하며, 남은 것은 다음 달로 넘어가지 않습니다.
+- 편지, 사진, 목소리, 선물, 질문을 하나 보내면 1통입니다. 답장, 링크로 보낸 것, 나에게 보낸 것도 같습니다. 여럿이 함께 보내기는 만든 사람에게만 1통으로 셉니다. 받은 질문에 답하는 것, 내 우체통을 만드는 것, 친구의 우체통이나 함께 보내기에 글을 적는 것은 세지 않습니다. 부치고 10분 안에 되돌리거나, 함께 보내기를 떠나기 전에 취소하면 그 1통은 다시 생깁니다.
+- 이용권이 있으면 한 달 횟수 제한 없이 보낼 수 있습니다. 이용권은 산 사람에게만 적용됩니다. 지나친 전송을 막는 하루 제한(아래 6)은 누구에게나 있습니다.
+- 이용권은 연간 구독, 월간 구독, 평생 세 가지이고 하는 일은 모두 같습니다. 값과 기간은 사기 전에 이용권 화면에 나옵니다.
+- 결제는 이용자의 Apple 계정으로 합니다. **연간과 월간 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 기간만큼 자동으로 갱신되고 결제됩니다.** 해지는 휴대폰의 설정 > 맨 위의 내 이름 > 구독에서 하며, 해지해도 이미 결제한 기간이 끝날 때까지 이용권이 이어집니다. 앱을 지우거나 탈퇴하는 것만으로는 해지되지 않습니다.
+- 평생 이용권은 한 번만 결제하고, 서비스를 제공하는 동안 계속 이어집니다. 구독 중에 사면 남은 구독은 직접 해지해 주세요.
 - 결제 취소와 환불은 Apple이 처리합니다([reportaproblem.apple.com](https://reportaproblem.apple.com)). 관련 법이 정한 청약 철회와 환불의 권리는 그대로 있습니다. 미성년자가 법정대리인의 동의 없이 결제했으면 본인이나 법정대리인이 취소할 수 있습니다.
-- 이용권이 끝나도 받은 것과 주소록은 지우지 않습니다. 이용권을 다시 시작하면 이어서 쓸 수 있습니다.
+- 이용권이 끝나면 이용권 없이 쓰는 것으로 돌아갑니다. 받은 것과 주소록은 그대로 있고, 받은 것은 계속 열어 볼 수 있습니다.
+- 무료로 보낼 수 있는 수는 바뀔 수 있습니다. 줄일 때는 아래 10에 따라 앱에서 미리 알립니다.
 
 ## 6. 보내고 받는 것
 
@@ -97,7 +101,7 @@ Yunhyung Nam · 123imyhnam123@gmail.com
 
 # Go Letter Go Terms of Service
 
-Effective date: December 27, 2026
+Effective date: December 28, 2026
 
 ## 1. These terms
 
@@ -122,12 +126,16 @@ You must be at least 14 years old, or older if the law where you live says so. I
 
 ## 5. Passes
 
-- You need a pass to use the app, both to send things and to open what you receive in the app. Watching a journey from a link, and writing a line for a group letter or a mailbox, do not need one.
-- There are three passes: a yearly subscription, a monthly subscription and a lifetime pass. All of them open the same features. Prices and periods are shown on the pass screen before you buy.
-- Payment is charged to your Apple Account. **Yearly and monthly subscriptions renew automatically for the same period, and are charged, unless you cancel at least 24 hours before the current period ends.** To cancel, go to your iPhone's Settings > your name > Subscriptions. You can keep using the app until the period you paid for ends. Deleting the app or your account does not cancel a subscription.
+- You can use the app without a pass. Receiving things, opening what you received and watching a journey never need one.
+- Without a pass, you can send a set number of things for free each month. It is currently 5, and you can see how many are left on the screen where you choose what to send and in Settings. It starts again on the 1st of each month, and what is left does not carry over.
+- Each letter, photo, voice recording, gift or question you send counts as one. So do replies, things sent by link and things sent to yourself. A group letter counts as one, only for the person who creates it. Answering a question you received, creating a mailbox, and writing in a friend's mailbox or a group letter do not count. If you take something back within 10 minutes of posting, or cancel a group letter before it leaves, it is given back to you.
+- With a pass, there is no monthly limit on sending. A pass applies only to the person who bought it. The daily limit that prevents excessive sending (section 6) applies to everyone.
+- There are three passes: a yearly subscription, a monthly subscription and a lifetime pass. All of them do the same thing. Prices and periods are shown on the pass screen before you buy.
+- Payment is charged to your Apple Account. **Yearly and monthly subscriptions renew automatically for the same period, and are charged, unless you cancel at least 24 hours before the current period ends.** To cancel, go to your iPhone's Settings > your name > Subscriptions. Your pass stays active until the period you paid for ends. Deleting the app or your account does not cancel a subscription.
 - The lifetime pass is paid once and lasts for as long as the service is provided. If you buy it while subscribed, please cancel the remaining subscription yourself.
 - Cancellations and refunds are handled by Apple ([reportaproblem.apple.com](https://reportaproblem.apple.com)). Any right to withdraw or be refunded that the law gives you stays in place. If a minor buys a pass without the consent of a parent or guardian, the minor or the parent or guardian may cancel the purchase.
-- When a pass ends, what you received and your contacts are not deleted. Start a pass again and you carry on where you left off.
+- When a pass ends, you go back to using the app without one. What you received and your contacts stay, and you can still open what you received.
+- The number of things you can send for free may change. If it goes down, you will be told in the app ahead of time, as described in section 10.
 
 ## 6. What you send and receive
 
