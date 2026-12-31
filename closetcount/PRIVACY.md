@@ -1,6 +1,6 @@
 # 몇벌 개인정보 처리방침
 
-시행일: 2026년 12월 30일
+시행일: 2026년 12월 31일
 
 몇벌은 Yunhyung Nam(이하 '개발자')이 만든, 가진 옷을 찍어 쇼핑몰처럼 모아 보는 아이폰 앱입니다. 이 문서는 앱을 쓸 때 정보가 어떻게 다뤄지는지 설명합니다.
 
@@ -8,7 +8,7 @@
 
 ## 옷장은 휴대폰에만 있습니다
 
-앱은 찍거나 고른 옷 사진, 만들어진 상품 사진, 옷에 적어 둔 것(분류, 이름, 브랜드, 가격, 사이즈, 산 날과 산 곳, 계절, 색, 메모)을 휴대폰의 앱 안에만 저장합니다. 앱에는 계정도, 로그인도 없으며, 개발자는 이 옷장을 볼 수 없습니다.
+앱은 찍거나 고른 옷 사진, 만들어진 상품 사진, 옷에 적어 둔 것(분류, 이름, 브랜드, 가격, 사이즈, 색)을 휴대폰의 앱 안에만 저장합니다. 앱에는 계정도, 로그인도 없으며, 개발자는 이 옷장을 볼 수 없습니다.
 
 - **지우기:** 옷을 지우면 그 옷의 사진과 적어 둔 것이 함께 지워집니다. 앱을 지우면 옷장이 모두 지워집니다.
 - **옷장 내보내기:** 직접 고를 때만 사진까지 담은 파일을 만들어 휴대폰의 공유 화면으로 넘깁니다. 그 파일을 어디에 둘지는 직접 정합니다.
@@ -20,7 +20,7 @@
 처음 옷을 찍을 때 앱이 사진을 Google의 AI로 보내도 되는지 묻습니다. **만 18세 이상이고 동의한 사람의 사진만 보냅니다.** 동의하지 않아도 앱을 쓸 수 있고, 그때는 찍은 사진이 그대로 옷장에 들어갑니다. 앱의 설정에 있는 'AI로 만들기'에서 언제든 끄거나 다시 켤 수 있습니다.
 
 - 보내는 것: 만들 옷을 찍은 사진 한 장(크기를 줄이고, 찍은 곳이나 때 같은 정보는 넣지 않습니다), 사진에서 잰 옷의 색, 분류 목록(직접 만든 분류의 이름 포함), 앱의 언어
-- 보내지 않는 것: 다른 사진, 옷에 적어 둔 것(브랜드, 가격, 산 곳, 메모 등), 이름·이메일·연락처
+- 보내지 않는 것: 다른 사진, 옷에 적어 둔 것(이름, 브랜드, 가격, 사이즈 등), 이름·이메일·연락처
 - 가는 길: 사진은 암호화된 연결로 개발자의 서버(Google Cloud, 대한민국 서울)를 거쳐 Google의 AI(Gemini)로 갑니다. AI가 만든 상품 사진과 알아본 것(분류, 색, 이름, 브랜드)이 같은 길로 돌아와 휴대폰에 저장됩니다.
 - 보관: 개발자의 서버는 사진도, 만든 그림도, 알아본 것도 저장하지 않습니다. Google은 이 사진을 AI를 가르치는 데 쓰지 않습니다. 다만 정책을 어기는 사용을 찾아내기 위해 보낸 것과 만든 것을 정해진 기간(최대 90일) 보관할 수 있습니다.
 
@@ -28,11 +28,12 @@
 
 ## 만든 옷의 수를 세는 기록
 
-무료 5벌과 이용권마다 정해진 수를 세고 부정한 사용을 막기 위해, 개발자의 서버(Google Cloud, 대한민국 서울)에 아래 것을 저장합니다. 이름이나 이메일은 없습니다. AI를 쓰는 데 동의하거나 이용권 화면을 열기 전에는 아무것도 보내지 않습니다.
+무료 2벌과 이용권마다 정해진 수를 세고 부정한 사용을 막기 위해, 개발자의 서버(Google Cloud, 대한민국 서울)에 아래 것을 저장합니다. 이름이나 이메일은 없습니다. AI를 쓰는 데 동의하거나 이용권 화면을 열기 전에는 아무것도 보내지 않습니다.
 
 - 앱이 만든 임의의 번호. 아이폰의 키체인에 두며, iCloud 키체인을 켜 두었으면 본인의 다른 Apple 기기에도 놓입니다. 앱을 지워도 키체인에 남아 있어, 다시 깔았을 때 이용권과 남은 수를 이어서 씁니다
 - AI로 만든 옷의 수, 최근에 만든 때, 처음과 마지막으로 쓴 때
 - 이용권의 종류, 시작하고 끝나는 때, 갱신되는지 여부
+- 추가로 산 벌 수와 그 가운데 쓴 수
 - 진짜 앱이 보낸 요청인지 확인하는 공개 키(Apple의 App Attest)
 
 IP 주소는 짧은 시간에 요청이 지나치게 많은지 보는 데만 쓰고 저장하지 않습니다. 다만 서버에 오류가 났을 때의 접속 기록에는 IP 주소가 남을 수 있으며, 30일이 지나면 지워집니다.
@@ -43,8 +44,8 @@ IP 주소는 짧은 시간에 요청이 지나치게 많은지 보는 데만 쓰
 
 어떤 기능이 쓰이는지 알고 앱을 고치기 위해, 앱은 익명 사용 통계를 인터넷으로 PostHog(PostHog, Inc., 미국 서버)에 보냅니다.
 
-- 보내는 것: 연 화면의 이름, 한 동작(AI를 쓰는 데 동의했는지, 상품 사진을 만든 것과 걸린 시간의 어림, 만들지 못한 이유, 옷을 넣은 것과 그 분류의 종류, 분류를 AI가 맞혔는지, 옷을 고치거나 정리하거나 지운 것, 카메라 권한 허용 여부, 고르거나 넣거나 내보낸 옷의 수를 '2~5벌'처럼 묶은 것, 찾기와 차례·조건 바꾸기를 쓴 것, 설정 변경, 이용권 화면을 본 것과 연 곳, 무료 수를 다 채운 것, 구매의 시작·완료·취소·실패·복원과 고른 이용권), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
-- 보내지 않는 것: 사진, 옷의 이름·브랜드·가격·산 곳·메모, 직접 만든 분류의 이름, 찾은 말, 이름·이메일·연락처, 광고 식별자(IDFA), 위의 임의의 번호
+- 보내는 것: 연 화면의 이름, 한 동작(AI를 쓰는 데 동의했는지, 상품 사진을 만든 것과 걸린 시간의 어림, 만들지 못한 이유, 옷을 넣은 것과 그 분류의 종류, 분류를 AI가 맞혔는지, 옷을 고치거나 정리하거나 지운 것, 카메라 권한 허용 여부, 고르거나 넣거나 내보낸 옷의 수를 '2~5벌'처럼 묶은 것, 찾기와 차례·조건 바꾸기를 쓴 것, 설정 변경, 이용권 화면을 본 것과 연 곳, 무료 수를 다 채운 것, 구매의 시작·완료·취소·실패·복원과 고른 이용권이나 추가 벌 수), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
+- 보내지 않는 것: 사진, 옷의 이름·브랜드·가격·사이즈, 직접 만든 분류의 이름, 찾은 말, 이름·이메일·연락처, 광고 식별자(IDFA), 위의 임의의 번호
 - IP 주소로 지역을 알아내지 않도록 설정했습니다. 다만 인터넷 연결의 특성상 PostHog가 접속할 때의 IP 주소를 받습니다.
 
 **끄는 방법:** 앱의 설정에서 '사용 통계 보내기'를 끄면 그때부터 보내지 않습니다. 꺼도 앱의 모든 기능을 그대로 쓸 수 있습니다.
@@ -55,11 +56,11 @@ IP 주소는 짧은 시간에 요청이 지나치게 많은지 보는 데만 쓰
 
 ## 구매
 
-이용권(연간·6개월·월간 구독)의 결제는 Apple(App Store)이 처리합니다. 카드 번호 같은 결제 수단 정보는 앱에 전달되지 않습니다.
+이용권(연간·6개월·월간 구독)과 벌 수 추가(한 번만 결제)의 결제는 Apple(App Store)이 처리합니다. 카드 번호 같은 결제 수단 정보는 앱에 전달되지 않습니다.
 
-이용권이 있는지 확인하기 위해 앱과 개발자의 서버는 RevenueCat(RevenueCat, Inc., 미국)을 씁니다.
+이용권과 추가로 산 벌 수를 확인하기 위해 앱과 개발자의 서버는 RevenueCat(RevenueCat, Inc., 미국)을 씁니다.
 
-- RevenueCat이 받는 것: App Store의 구매 기록(고른 이용권, 가격과 통화, 산 때와 끝나는 때, 갱신·해지·환불 여부), 위에서 말한 앱이 만든 임의의 번호, 기기 종류·운영체제 버전·앱 버전·언어·스토어 국가, 접속할 때의 IP 주소
+- RevenueCat이 받는 것: App Store의 구매 기록(고른 이용권이나 추가 벌 수, 가격과 통화, 산 때와 끝나는 때, 갱신·해지·환불 여부), 위에서 말한 앱이 만든 임의의 번호, 기기 종류·운영체제 버전·앱 버전·언어·스토어 국가, 접속할 때의 IP 주소
 - 보내지 않는 것: 사진, 옷장에 적어 둔 것, 이름·이메일·연락처, 사용 통계에 쓰는 식별자
 
 이 정보는 이용권을 확인하고 되찾는 데, 그리고 판매 현황을 아는 데만 씁니다. 이용권을 확인하는 데 필요하므로 '사용 통계 보내기'를 꺼도 보냅니다.
@@ -126,7 +127,7 @@ Yunhyung Nam · 123imyhnam123@gmail.com
 
 # ClosetCount Privacy Policy
 
-Effective date: December 30, 2026
+Effective date: December 31, 2026
 
 ClosetCount is an iPhone app made by Yunhyung Nam ("the developer") for photographing the clothes you own and browsing them like a store. This policy explains what happens to your information when you use it.
 
@@ -134,7 +135,7 @@ ClosetCount is an iPhone app made by Yunhyung Nam ("the developer") for photogra
 
 ## Your closet stays on your iPhone
 
-The app stores the photos you take or pick, the product pictures made from them, and what you write about each item (category, name, brand, price, size, purchase date and store, season, color and notes) only inside the app on your iPhone. There is no account and no sign-in, and the developer cannot see your closet.
+The app stores the photos you take or pick, the product pictures made from them, and what you write about each item (category, name, brand, price, size and color) only inside the app on your iPhone. There is no account and no sign-in, and the developer cannot see your closet.
 
 - **Deleting:** when you delete an item, its photos and details are deleted with it. Deleting the app deletes your whole closet.
 - **Export closet:** only when you choose it, the app puts everything, photos included, into one file and hands it to your iPhone's share sheet. You decide where that file goes.
@@ -146,7 +147,7 @@ The app stores the photos you take or pick, the product pictures made from them,
 The first time you photograph an item, the app asks whether it may send your photos to Google's AI. **Photos are sent only for people who are 18 or older and have agreed.** You can use the app without agreeing; your photos then go into your closet as taken. You can turn this off or on again at any time with "Make with AI" in the app's settings.
 
 - What is sent: one photo of the item to be made (reduced in size, and without details such as where or when it was taken), the colors measured in the photo, the list of categories (including the names of categories you created), and the app's language.
-- What is never sent: your other photos; what you wrote about your items, such as brands, prices, stores and notes; and your name, email or contacts.
+- What is never sent: your other photos; what you wrote about your items, such as names, brands, prices and sizes; and your name, email or contacts.
 - The route: the photo travels over an encrypted connection through the developer's server (Google Cloud, in Seoul, South Korea) to Google's AI (Gemini). The product picture and what the AI recognized (category, color, name and brand) come back the same way and are stored on your iPhone.
 - How long it is kept: the developer's server stores neither the photo, nor the picture, nor what was recognized. Google does not use the photo to train AI. To detect use that breaks its policies, Google may keep what was sent and what was made for a limited period (up to 90 days).
 
@@ -154,11 +155,12 @@ Please keep anything that is not clothing out of the photo, such as faces, other
 
 ## Records that count the items made
 
-To count your 5 free items and the number included in each pass, and to prevent abuse, the developer's server (Google Cloud, in Seoul, South Korea) stores the following. It holds no name and no email. Nothing is sent before you agree to use AI or open the pass screen.
+To count your 2 free items and the number included in each pass, and to prevent abuse, the developer's server (Google Cloud, in Seoul, South Korea) stores the following. It holds no name and no email. Nothing is sent before you agree to use AI or open the pass screen.
 
 - A random number created by the app. It is kept in your iPhone's keychain and, if you use iCloud Keychain, on your other Apple devices too. It stays in the keychain when you delete the app, so that your pass and the number you have left continue if you install the app again.
 - How many items AI has made for you, when recent ones were made, and when you first and last used the service.
 - The kind of pass you have, when it starts and ends, and whether it renews.
+- How many extra items you bought and how many of them you have used.
 - A public key that shows a request comes from the genuine app (Apple's App Attest).
 
 IP addresses are used only to notice too many requests in a short time and are not stored. If the server fails, however, the access log of that request may contain the IP address. It is deleted after 30 days.
@@ -169,8 +171,8 @@ These records are deleted automatically 2 years after you last used the service,
 
 To learn which features are used and improve the app, ClosetCount sends anonymous usage statistics over the internet to PostHog (PostHog, Inc., servers in the United States).
 
-- What is sent: the names of screens you open; actions you take (whether you agreed to use AI, making a product picture and roughly how long it took, why one could not be made, adding an item and the kind of category it went into, whether the AI's category was right, editing, archiving or deleting an item, whether camera access was allowed, the number of items picked, added or exported as a range such as "2–5", using search, sorting or filters, settings changes, viewing the pass screen and where it was opened from, filling all free spots, and starting, completing, canceling, failing or restoring a purchase, with the plan); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
-- What is never sent: your photos; the names, brands, prices, stores and notes of your items; the names of categories you create; what you search for; your name, email or contacts; the advertising identifier (IDFA); and the random number described above.
+- What is sent: the names of screens you open; actions you take (whether you agreed to use AI, making a product picture and roughly how long it took, why one could not be made, adding an item and the kind of category it went into, whether the AI's category was right, editing, archiving or deleting an item, whether camera access was allowed, the number of items picked, added or exported as a range such as "2–5", using search, sorting or filters, settings changes, viewing the pass screen and where it was opened from, filling all free spots, and starting, completing, canceling, failing or restoring a purchase, with the plan or extra items); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
+- What is never sent: your photos; the names, brands, prices and sizes of your items; the names of categories you create; what you search for; your name, email or contacts; the advertising identifier (IDFA); and the random number described above.
 - The app is set not to work out your region from your IP address. As with any internet connection, PostHog still receives the IP address you connect from.
 
 **How to turn it off:** turn off "Share usage statistics" in the app's settings, and nothing more is sent from then on. Every feature keeps working.
@@ -181,11 +183,11 @@ These statistics are not used for advertising or for tracking you across other a
 
 ## Purchases
 
-Payments for passes (yearly, 6-month and monthly subscriptions) are handled by Apple (App Store). Payment details such as card numbers are never passed to the app.
+Payments for passes (yearly, 6-month and monthly subscriptions) and extra items (one-time purchases) are handled by Apple (App Store). Payment details such as card numbers are never passed to the app.
 
-The app and the developer's server use RevenueCat (RevenueCat, Inc., United States) to check whether you have a pass.
+The app and the developer's server use RevenueCat (RevenueCat, Inc., United States) to check whether you have a pass and how many extra items you bought.
 
-- What RevenueCat receives: your purchase record from the App Store (the plan, price and currency, when it was bought and when it ends, and whether it was renewed, canceled or refunded); the random number created by the app, described above; device model, operating system version, app version, language and store country; and the IP address you connect from.
+- What RevenueCat receives: your purchase record from the App Store (the plan or extra items, price and currency, when it was bought and when it ends, and whether it was renewed, canceled or refunded); the random number created by the app, described above; device model, operating system version, app version, language and store country; and the IP address you connect from.
 - What is never sent: your photos, anything you wrote in your closet, your name, email or contacts, and the identifier used for usage statistics.
 
 This information is used only to check and restore your pass and to understand sales. Because it is needed to check your pass, it is sent even when "Share usage statistics" is off.

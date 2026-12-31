@@ -8,31 +8,34 @@
 ## 이용권
 
 **무료로 어디까지 쓸 수 있나요?**
-옷 5벌까지 무료로 넣을 수 있어요. AI가 만드는 상품 사진도 들어 있고, 광고는 없어요. 여섯 번째 옷부터는 이용권이 필요해요. 만든 뒤에 지운 옷도 만든 수에 들어가요.
+옷 2벌까지 무료로 넣을 수 있어요. AI가 만드는 상품 사진도 들어 있고, 광고는 없어요. 두 벌을 다 넣은 뒤로 앱을 계속 쓰려면 이용권이 필요해요. 만든 뒤에 지운 옷도 만든 수에 들어가요.
 
 **연간, 6개월, 월간은 무엇이 다른가요?**
-AI로 만들 수 있는 옷의 수와 결제하는 기간, 값이 달라요. 연간은 1년에 180벌, 6개월은 6개월에 120벌, 월간은 한 달에 30벌이에요. 모두 해지할 때까지 자동으로 갱신되는 구독이고, 값은 이용권 화면에 나라에 맞게 보여요.
+AI로 만들 수 있는 옷의 수와 결제하는 기간, 값이 달라요. 연간은 매달 30벌, 6개월은 매달 25벌, 월간은 매달 20벌이에요. 모두 해지할 때까지 자동으로 갱신되는 구독이고, 값은 이용권 화면에 나라에 맞게 보여요.
 
 **만들 수 있는 수는 언제 다시 채워지나요?**
-구독이 갱신될 때마다 다시 채워져요. 쓰지 않고 남은 수는 다음 기간으로 넘어가지 않아요. 지금 남은 수는 앱의 **설정 > 이용권**에서 볼 수 있어요. 갱신되기 전에 다 썼으면 더 긴 이용권으로 바꿔 바로 이어서 만들거나, 찍은 사진을 그대로 넣을 수 있어요.
+이용권을 시작한 날부터 한 달마다 다시 채워져요. 쓰지 않고 남은 수는 다음 달로 넘어가지 않아요. 지금 남은 수는 앱의 **설정 > 이용권**에서 볼 수 있어요. 채워지기 전에 다 썼으면 벌 수를 추가하거나 더 긴 이용권으로 바꿔 바로 이어서 만들 수 있고, 찍은 사진을 그대로 넣을 수도 있어요.
+
+**이번 달 수를 다 썼는데 더 만들 수 있나요?**
+네. 이용권이 있으면 10벌이나 30벌을 추가로 살 수 있어요. 이번 달 수를 다 쓴 뒤에 카메라를 누르거나 **설정 > 이용권**을 열면 보여요. 한 번만 결제하고 자동으로 갱신되지 않아요. 추가한 수는 매달 채워지는 수를 다 쓴 다음에 쓰이고, 다 쓸 때까지 없어지지 않아요. 이용권이 끝나도 추가한 수가 남아 있으면 다 쓸 때까지 앱을 쓸 수 있어요.
 
 **다시 만들면 한 벌을 더 만든 것으로 세나요?**
-다 만든 옷에서 **다시 만들기**를 누르면 한 벌을 더 만든 것으로 세어요. AI가 만들지 못했거나 도중에 끊겼을 때는 세지 않아요.
+다 만든 옷에서 **AI로 다시 만들기**를 누르거나 사진을 바꾸면 한 벌을 더 만든 것으로 세어요. AI가 만들지 못했거나 도중에 끊겼을 때는 세지 않아요.
 
 **무료 체험이 있나요?**
-따로 없어요. 무료 5벌을 만들어 보고 마음에 들면 이용권을 골라 주세요.
+따로 없어요. 무료 2벌을 만들어 보고 마음에 들면 이용권을 골라 주세요.
 
 **구독은 어떻게 해지하나요?**
 앱의 **설정 > 이용권 > 구독 관리와 해지**를 누르면 해지하는 화면이 열려요. 휴대폰의 **설정 > 맨 위의 내 이름 > 구독 > 몇벌 > 구독 취소**에서도 해지할 수 있어요. 해지해도 이미 결제한 기간이 끝날 때까지는 계속 쓸 수 있어요. 앱을 지우는 것만으로는 해지되지 않아요.
 
 **이용권이 끝나면 넣어 둔 옷은 어떻게 되나요?**
-모두 그대로 남아 있어요. 보고, 찾고, 고치고, 내보낼 수도 있어요. 옷을 더 넣을 때만 이용권이 필요해요.
+지워지지 않고 휴대폰에 그대로 보관돼요. 다시 보고 쓰려면 이용권이 필요해요. 추가로 산 수가 남아 있으면 그것을 다 쓸 때까지는 그대로 쓸 수 있어요. 이용권이 없어도 이용권 화면 위의 **옷장 내보내기**로 옷을 모두 파일에 담을 수 있어요.
 
 **환불받고 싶어요.**
 결제와 환불은 Apple이 처리해요. [reportaproblem.apple.com](https://reportaproblem.apple.com)에서 몇벌을 골라 요청해 주세요.
 
 **휴대폰을 바꿨더니 이용권이 없다고 나와요.**
-이용권을 산 Apple 계정으로 로그인한 뒤, 이용권 화면 위의 **구매 복원**을 눌러 주세요.
+이용권을 산 Apple 계정으로 로그인한 뒤, 이용권 화면 위의 **구매 복원**을 눌러 주세요. 추가로 사고 남은 수도 함께 돌아와요.
 
 ## AI가 만드는 상품 사진
 
@@ -46,7 +49,7 @@ AI를 쓰는 데 동의하면 넣는 옷의 사진을 Google의 AI(Gemini)로 �
 밝은 곳에서 옷 한 벌만 보이게 찍어 주세요. 구겨지거나 조금 잘려도 AI가 온전한 옷으로 만들어요. 로고와 무늬가 있는 쪽이 보이면 더 똑같이 나와요. 얼굴이나 다른 사람은 나오지 않게 해 주세요.
 
 **만든 사진이 진짜 옷과 달라요.**
-옷 화면 오른쪽 위의 **⋯**를 누르면 다시 만들거나, 다른 사진으로 바꾸거나, 찍은 사진을 그대로 쓸 수 있어요. AI가 만든 그림이라 작은 글씨나 사진에 보이지 않던 부분은 진짜와 조금 다를 수 있어요. 찍은 사진은 상품 사진 아래의 **원본 사진**을 누르면 언제든 볼 수 있어요.
+옷 화면 오른쪽 위의 **⋯**를 누르면 **AI로 다시 만들기**, **사진 바꾸기**, **내가 찍은 사진으로 보기**가 있어요. 사진 바꾸기에서는 새로 찍거나 사진첩에서 골라요. AI가 만든 그림이라 작은 글씨나 사진에 보이지 않던 부분은 진짜와 조금 다를 수 있어요. 찍은 사진은 상품 사진 아래의 **원본 사진**을 누르면 언제든 볼 수 있어요.
 
 **만드는 데 얼마나 걸리나요?**
 보통 10초에서 20초쯤 걸리고, 붐비면 더 걸릴 수 있어요. 기다리지 않고 다음 옷을 찍거나 앱을 둘러봐도 돼요. 인터넷이 끊기거나 앱을 닫으면 멈췄다가, 다시 이어지거나 앱을 열 때 저절로 이어서 만들어요.
@@ -96,31 +99,34 @@ ClosetCount turns photos of the clothes you own into a closet you can browse lik
 ## Passes
 
 **How much can I do for free?**
-You can add your first 5 items for free, including the product pictures AI makes. There are no ads. From the sixth item on you need a pass. Items you delete after they were made still count.
+You can add your first 2 items for free, including the product pictures AI makes. There are no ads. Once you have used them, you need a pass to keep using the app. Items you delete after they were made still count.
 
 **How do the yearly, 6-month and monthly passes differ?**
-They differ in how many items AI can make, the billing period and the price. The yearly pass covers 180 items a year, the 6-month pass 120 items every 6 months, and the monthly pass 30 items a month. Each is a subscription that renews automatically until you cancel. Prices are shown on the pass screen in your local currency.
+They differ in how many items AI can make, the billing period and the price. The yearly pass covers 30 items every month, the 6-month pass 25 items every month, and the monthly pass 20 items every month. Each is a subscription that renews automatically until you cancel. Prices are shown on the pass screen in your local currency.
 
 **When does the number of items refill?**
-At every renewal. Unused items don't carry over. The number you have left is shown in the app under **Settings > Pass**. If you use them all before the renewal, you can switch to a longer pass and keep going right away, or add your photos as taken.
+Every month, counted from the day your pass started. Unused items don't carry over to the next month. The number you have left is shown in the app under **Settings > Pass**. If you use them all before the refill, you can buy more items or switch to a longer pass and keep going right away, or add your photos as taken.
+
+**I've used this month's items. Can I make more?**
+Yes. With a pass, you can buy 10 or 30 more items. Once this month's items are used up, the option appears when you tap the camera button or open **Settings > Pass**. You pay once, and it doesn't renew. The extra items are used after your monthly ones and stay until you use them. If your pass ends while you still have some left, you can keep using the app until they run out.
 
 **Does making an item again count as one more?**
-Yes. Tapping **Make it again** on a finished item counts as one more item. If AI couldn't make the picture, or it was interrupted, it doesn't count.
+Yes. Tapping **Remake with AI** on a finished item, or changing its photo, counts as one more item. If AI couldn't make the picture, or it was interrupted, it doesn't count.
 
 **Is there a free trial?**
-There is no separate trial. Make your 5 free items, and pick a pass if you like them.
+There is no separate trial. Make your 2 free items, and pick a pass if you like them.
 
 **How do I cancel?**
 In the app, tap **Settings > Pass > Manage or cancel** to open the page where you can cancel. You can also go to **Settings > your name > Subscriptions > ClosetCount > Cancel Subscription** on your iPhone. You can keep using the pass until the period you paid for ends. Deleting the app does not cancel a subscription.
 
 **What happens to my clothes when my pass ends?**
-They all stay. You can still see, search, edit and export them. You only need a pass to add more.
+They are not deleted. They stay stored on your iPhone, and you need a pass to see and use them again. If you still have extra items you bought, you can keep using the app until they run out. Even without a pass, **Export closet** at the top of the pass screen saves all of them to a file.
 
 **How do I get a refund?**
 Apple handles payments and refunds. Choose ClosetCount at [reportaproblem.apple.com](https://reportaproblem.apple.com) and send a request.
 
 **I changed phones and my pass is gone.**
-Sign in with the Apple Account you bought it with, then tap **Restore purchases** at the top of the pass screen.
+Sign in with the Apple Account you bought it with, then tap **Restore purchases** at the top of the pass screen. Extra items you bought and haven't used come back too.
 
 ## Product pictures made by AI
 
@@ -134,7 +140,7 @@ Yes. Turn off **Settings > Make with AI** in the app, and your photos are kept a
 Photograph one item at a time in a bright place. If it is wrinkled or a bit cut off, AI still makes it whole. Showing the side with the logo or pattern gives a closer match. Please keep faces and other people out of the photo.
 
 **The picture doesn't match my item.**
-Tap **⋯** at the top right of the item to make it again, choose another photo, or use your photo as is. The picture is made by AI, so small lettering or parts that weren't visible in your photo can differ a little from the real thing. To see the photo you took, tap **Original photo** under the product picture.
+Tap **⋯** at the top right of the item for **Remake with AI**, **Change photo**, and **Show my own photo**. Change photo lets you take a new one or pick one from your library. The picture is made by AI, so small lettering or parts that weren't visible in your photo can differ a little from the real thing. To see the photo you took, tap **Original photo** under the product picture.
 
 **How long does it take?**
 Usually 10 to 20 seconds, and longer when it is busy. You don't have to wait: photograph the next item or look around. If you go offline or close the app, it pauses and continues by itself when you are back.
