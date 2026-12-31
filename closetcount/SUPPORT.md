@@ -49,10 +49,10 @@ AI를 쓰는 데 동의하면 넣는 옷의 사진을 Google의 AI(Gemini)로 �
 밝은 곳에서 옷 한 벌만 보이게 찍어 주세요. 구겨지거나 조금 잘려도 AI가 온전한 옷으로 만들어요. 로고와 무늬가 있는 쪽이 보이면 더 똑같이 나와요. 얼굴이나 다른 사람은 나오지 않게 해 주세요.
 
 **만든 사진이 진짜 옷과 달라요.**
-옷 화면 오른쪽 위의 **⋯**를 누르면 **AI로 다시 만들기**, **사진 바꾸기**, **내가 찍은 사진으로 보기**가 있어요. 사진 바꾸기에서는 새로 찍거나 사진첩에서 골라요. AI가 만든 그림이라 작은 글씨나 사진에 보이지 않던 부분은 진짜와 조금 다를 수 있어요. 찍은 사진은 상품 사진 아래의 **원본 사진**을 누르면 언제든 볼 수 있어요.
+옷 화면 오른쪽 위의 **⋯**를 누르고 **AI로 다시 만들기**를 골라 주세요. 같은 사진으로 새로 만들고, 한 벌을 더 만든 것으로 세어요. 사진이 어둡거나 많이 가려졌으면 그 옷을 지우고 다시 찍는 편이 나아요. AI가 만든 그림이라 작은 글씨나 사진에 보이지 않던 부분은 진짜와 조금 다를 수 있어요. 찍은 사진은 옷 이름 옆의 **원본**을 누르면 언제든 볼 수 있어요.
 
 **만드는 데 얼마나 걸리나요?**
-보통 10초에서 20초쯤 걸리고, 붐비면 더 걸릴 수 있어요. 기다리지 않고 다음 옷을 찍거나 앱을 둘러봐도 돼요. 인터넷이 끊기거나 앱을 닫으면 멈췄다가, 다시 이어지거나 앱을 열 때 저절로 이어서 만들어요.
+보통 10초에서 20초쯤 걸리고, 붐비면 더 걸릴 수 있어요. 기다리지 않아도 돼요. **옷장에서 기다리기**를 누르고 다음 옷을 찍거나 앱을 둘러보세요. 옷장에 '옷을 만들고 있어요'라고 보이다가 다 되면 상품 사진으로 바뀌어요. 인터넷이 끊기거나 앱을 닫으면 멈췄다가, 다시 이어지거나 앱을 열 때 저절로 이어서 만들어요.
 
 ## 자주 묻는 질문
 
@@ -63,13 +63,13 @@ AI를 쓰는 데 동의하면 넣는 옷의 사진을 Google의 AI(Gemini)로 �
 옷 화면에서 **고치기**를 누르고 분류를 골라 주세요. 이름과 브랜드, 색도 거기서 고칠 수 있어요.
 
 **내 분류를 만들 수 있나요?**
-네. **설정 > 분류 고치기**에서 만들고, 이름을 바꾸고, 차례를 옮길 수 있어요. 옷장 위쪽에 그 차례대로 보여요.
+네. 분류를 고르는 창 맨 끝의 **새 분류**나 **설정 > 분류 고치기**에서 만들어요. 만든 분류는 고르는 창에서 귀퉁이의 **×**를 누르면 지워져요. 분류 고치기에서는 어느 분류든 이름을 바꾸고, 지우고, 차례를 옮길 수 있어요. 분류를 지워도 옷은 지워지지 않아요.
 
 **설정은 어디에 있나요?**
 아래 막대의 맨 오른쪽 단추로 **요약**을 열고, 오른쪽 위의 **⋯**를 누르면 열려요.
 
 **버리거나 판 옷은 어떻게 하나요?**
-옷 화면의 **정리한 옷으로 옮기기**를 눌러 주세요. 옷장과 벌 수에서는 빠지고 기록은 남아요. 다시 옷장으로 되돌릴 수도 있어요.
+옷 화면 오른쪽 위의 **⋯**를 누르고 **이 옷 지우기**를 골라 주세요. 옷장과 벌 수에서 빠져요. 사진과 적어 둔 것도 함께 지워지고 되돌릴 수 없어요.
 
 **휴대폰을 바꾸면 옷장을 어떻게 옮기나요?**
 쓰던 휴대폰의 **설정 > 옷장 내보내기**로 파일을 만들어 파일 앱에 두거나 나에게 보내세요. 새 휴대폰에서 **설정 > 옷장 가져오기**를 누르고 그 파일을 고르면 사진까지 모두 옮겨져요. 아이폰을 백업해 새 휴대폰에 복원해도 함께 옮겨져요.
@@ -140,10 +140,10 @@ Yes. Turn off **Settings > Make with AI** in the app, and your photos are kept a
 Photograph one item at a time in a bright place. If it is wrinkled or a bit cut off, AI still makes it whole. Showing the side with the logo or pattern gives a closer match. Please keep faces and other people out of the photo.
 
 **The picture doesn't match my item.**
-Tap **⋯** at the top right of the item for **Remake with AI**, **Change photo**, and **Show my own photo**. Change photo lets you take a new one or pick one from your library. The picture is made by AI, so small lettering or parts that weren't visible in your photo can differ a little from the real thing. To see the photo you took, tap **Original photo** under the product picture.
+Tap **⋯** at the top right of the item and choose **Remake with AI**. It makes a new picture from the same photo and counts as one more item. If the photo was dark or much of the item was hidden, it works better to delete the item and photograph it again. The picture is made by AI, so small lettering or parts that weren't visible in your photo can differ a little from the real thing. To see the photo you took, tap **Original** next to the item's name.
 
 **How long does it take?**
-Usually 10 to 20 seconds, and longer when it is busy. You don't have to wait: photograph the next item or look around. If you go offline or close the app, it pauses and continues by itself when you are back.
+Usually 10 to 20 seconds, and longer when it is busy. You don't have to wait there: tap **Go to closet while it finishes**, then photograph the next item or look around. The item says "Making your item…" in your closet and changes to the product picture when it is ready. If you go offline or close the app, it pauses and continues by itself when you are back.
 
 ## Common questions
 
@@ -154,13 +154,13 @@ Yes. In the camera, tap **Several** to photograph items one after another. You c
 Tap **Edit** on the item and choose another category. You can also correct the name, brand and color there.
 
 **Can I make my own categories?**
-Yes. In **Settings > Categories** you can add, rename and reorder them. They appear in that order at the top of your closet.
+Yes. Tap **New category** at the end of the list when you choose a category, or go to **Settings > Categories**. To delete one you made, tap the **×** on it in that list. In Settings you can rename, delete and reorder any category. Deleting a category doesn't delete the items in it.
 
 **Where are the settings?**
 Open **Summary** with the right button of the bar at the bottom, then tap **⋯** at the top right.
 
 **What about clothes I sold or gave away?**
-Open the item and tap **Move to archive**. It no longer counts in your closet, but the record stays. You can put it back at any time.
+Open the item, tap **⋯** at the top right and choose **Delete this item**. It no longer counts in your closet. The photo and everything you wrote are deleted too, and this can't be undone.
 
 **How do I move my closet to a new phone?**
 On the old phone, tap **Settings > Export closet** and save the file to the Files app or send it to yourself. On the new phone, tap **Settings > Import closet** and choose that file. Photos are included. Restoring an iPhone backup to the new phone also brings your closet along.

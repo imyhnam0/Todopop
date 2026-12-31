@@ -44,7 +44,7 @@ IP 주소는 짧은 시간에 요청이 지나치게 많은지 보는 데만 쓰
 
 어떤 기능이 쓰이는지 알고 앱을 고치기 위해, 앱은 익명 사용 통계를 인터넷으로 PostHog(PostHog, Inc., 미국 서버)에 보냅니다.
 
-- 보내는 것: 연 화면의 이름, 한 동작(AI를 쓰는 데 동의했는지, 상품 사진을 만든 것과 걸린 시간의 어림, 만들지 못한 이유, 옷을 넣은 것과 그 분류의 종류, 분류를 AI가 맞혔는지, 옷을 고치거나 정리하거나 지운 것, 카메라 권한 허용 여부, 고르거나 넣거나 내보낸 옷의 수를 '2~5벌'처럼 묶은 것, 찾기와 차례·조건 바꾸기를 쓴 것, 설정 변경, 이용권 화면을 본 것과 연 곳, 무료 수를 다 채운 것, 구매의 시작·완료·취소·실패·복원과 고른 이용권이나 추가 벌 수), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
+- 보내는 것: 연 화면의 이름, 한 동작(AI를 쓰는 데 동의했는지, 상품 사진을 만든 것과 걸린 시간의 어림, 만들지 못한 이유, 옷을 넣은 것과 그 분류의 종류, 분류를 AI가 맞혔는지, 옷이나 분류를 고치거나 지운 것, 분류를 만든 것과 그때 고른 가까운 기본 분류, 카메라 권한 허용 여부, 고르거나 넣거나 내보낸 옷의 수를 '2~5벌'처럼 묶은 것, 찾기와 차례·조건 바꾸기를 쓴 것, 설정 변경, 이용권 화면을 본 것과 연 곳, 무료 수를 다 채운 것, 구매의 시작·완료·취소·실패·복원과 고른 이용권이나 추가 벌 수), 앱 설치·업데이트·열기·닫기, 기기 종류·운영체제 버전·앱 버전·언어 같은 기기 정보, 설치마다 새로 만들어지는 임의의 식별자
 - 보내지 않는 것: 사진, 옷의 이름·브랜드·가격·사이즈, 직접 만든 분류의 이름, 찾은 말, 이름·이메일·연락처, 광고 식별자(IDFA), 위의 임의의 번호
 - IP 주소로 지역을 알아내지 않도록 설정했습니다. 다만 인터넷 연결의 특성상 PostHog가 접속할 때의 IP 주소를 받습니다.
 
@@ -171,7 +171,7 @@ These records are deleted automatically 2 years after you last used the service,
 
 To learn which features are used and improve the app, ClosetCount sends anonymous usage statistics over the internet to PostHog (PostHog, Inc., servers in the United States).
 
-- What is sent: the names of screens you open; actions you take (whether you agreed to use AI, making a product picture and roughly how long it took, why one could not be made, adding an item and the kind of category it went into, whether the AI's category was right, editing, archiving or deleting an item, whether camera access was allowed, the number of items picked, added or exported as a range such as "2–5", using search, sorting or filters, settings changes, viewing the pass screen and where it was opened from, filling all free spots, and starting, completing, canceling, failing or restoring a purchase, with the plan or extra items); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
+- What is sent: the names of screens you open; actions you take (whether you agreed to use AI, making a product picture and roughly how long it took, why one could not be made, adding an item and the kind of category it went into, whether the AI's category was right, editing or deleting an item or a category, creating a category and the built-in category it is closest to, whether camera access was allowed, the number of items picked, added or exported as a range such as "2–5", using search, sorting or filters, settings changes, viewing the pass screen and where it was opened from, filling all free spots, and starting, completing, canceling, failing or restoring a purchase, with the plan or extra items); app install, update, open and close; device information such as model, operating system version, app version and language; and a random identifier created for each install.
 - What is never sent: your photos; the names, brands, prices and sizes of your items; the names of categories you create; what you search for; your name, email or contacts; the advertising identifier (IDFA); and the random number described above.
 - The app is set not to work out your region from your IP address. As with any internet connection, PostHog still receives the IP address you connect from.
 
