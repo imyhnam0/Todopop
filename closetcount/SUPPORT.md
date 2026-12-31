@@ -40,13 +40,22 @@ AI로 만들 수 있는 옷의 수와 결제하는 기간, 값이 달라요. 연
 ## AI가 만드는 상품 사진
 
 **찍은 사진은 어디로 가나요?**
-AI를 쓰는 데 동의하면 넣는 옷의 사진을 Google의 AI(Gemini)로 보내 상품 사진을 만들어요. 사진은 AI를 가르치는 데 쓰지 않고, 저희 서버에도 남기지 않아요. 옷장은 이 휴대폰에만 저장돼요. 자세한 것은 [개인정보 처리방침](PRIVACY.md)에 있어요.
+AI를 쓰는 데 동의하면 넣는 옷의 사진을 Google의 AI(Gemini)로 보내 상품 사진을 만들어요. 사진은 AI를 가르치는 데 쓰지 않고, 저희 서버에도 남기지 않아요. AI가 만든 사진을 직접 신고했을 때만 그 사진을 90일 동안 보관해요. 옷장은 이 휴대폰에만 저장돼요. 자세한 것은 [개인정보 처리방침](PRIVACY.md)에 있어요.
 
 **AI 없이 쓸 수 있나요?**
 네. 앱의 **설정 > AI로 만들기**를 끄면 찍은 사진이 그대로 들어가요. AI는 만 18세 이상만 쓸 수 있어요.
 
 **어떻게 찍으면 잘 나오나요?**
 밝은 곳에서 옷 한 벌만 보이게 찍어 주세요. 구겨지거나 조금 잘려도 AI가 온전한 옷으로 만들어요. 로고와 무늬가 있는 쪽이 보이면 더 똑같이 나와요. 얼굴이나 다른 사람은 나오지 않게 해 주세요.
+
+**어떤 사진은 만들지 않나요?**
+사람이 나온 사진은 만들지 않아요. 옷을 벗어 바닥에 놓거나 걸어 두고 찍어 주세요. 옷을 든 손이나 마네킹은 괜찮아요. 성적이거나 잔혹하거나 혐오스러운 것, 무기나 마약 같은 위험한 것이 나온 사진도 만들지 않아요. AI가 만들기 전과 후에 모두 확인하고, 만들지 않은 것은 만든 수에 세지 않아요.
+
+**AI를 한동안 쓸 수 없다고 나와요.**
+성적이거나 잔혹하거나 혐오스럽거나 위험한 사진을 30일 안에 세 번 보내면 30일 동안 AI로 만들 수 없어요. 사람이 나온 사진은 여기에 세지 않아요. 옷장은 그대로 쓰고, 찍은 사진도 그대로 넣을 수 있어요. 잘못 막혔다면 아래 이메일로 알려 주세요.
+
+**AI가 만든 사진이 부적절해요.**
+옷 화면 오른쪽 위의 **⋯**를 누르고 **AI 사진 신고하기**에서 까닭을 골라 주세요. AI가 만든 그 사진만 저희에게 오고, 옷장에서는 바로 빠져요. 옷은 찍은 사진으로 남아요. 옷장은 다른 사람에게 보이지 않고, 앱 안에서 다른 사람과 만나거나 사진을 나누는 기능은 없어요.
 
 **만든 사진이 진짜 옷과 달라요.**
 옷 화면 오른쪽 위의 **⋯**를 누르고 **AI로 다시 만들기**를 골라 주세요. 같은 사진으로 새로 만들고, 한 벌을 더 만든 것으로 세어요. 사진이 어둡거나 많이 가려졌으면 그 옷을 지우고 다시 찍는 편이 나아요. AI가 만든 그림이라 작은 글씨나 사진에 보이지 않던 부분은 진짜와 조금 다를 수 있어요. 찍은 사진은 옷 이름 옆의 **원본**을 누르면 언제든 볼 수 있어요.
@@ -131,13 +140,22 @@ Sign in with the Apple Account you bought it with, then tap **Restore purchases*
 ## Product pictures made by AI
 
 **Where do my photos go?**
-If you agree to use AI, the photo of each item you add is sent to Google's AI (Gemini) to make the product picture. It isn't used to train AI, and it isn't kept on our server. Your closet is stored only on your iPhone. The [Privacy Policy](PRIVACY.md) has the details.
+If you agree to use AI, the photo of each item you add is sent to Google's AI (Gemini) to make the product picture. It isn't used to train AI, and it isn't kept on our server. Only if you report a picture made by AI do we keep that picture, for 90 days. Your closet is stored only on your iPhone. The [Privacy Policy](PRIVACY.md) has the details.
 
 **Can I use the app without AI?**
 Yes. Turn off **Settings > Make with AI** in the app, and your photos are kept as taken. You need to be 18 or older to use AI.
 
 **How do I get the best result?**
 Photograph one item at a time in a bright place. If it is wrinkled or a bit cut off, AI still makes it whole. Showing the side with the logo or pattern gives a closer match. Please keep faces and other people out of the photo.
+
+**Which photos does AI refuse?**
+Photos that show a person. Take the item off and lay it down or hang it up. A hand holding the item or a mannequin is fine. AI also refuses photos with anything sexual, gory or hateful, or dangerous things such as weapons and drugs. The check runs before and after a picture is made, and a refused photo doesn't count as an item.
+
+**The app says AI is unavailable for a while.**
+After three sexual, gory, hateful or dangerous photos within 30 days, AI is unavailable for 30 days. Photos of people don't count toward this. Your closet keeps working, and you can still add photos as taken. If you think this is a mistake, write to the email address below.
+
+**A picture made by AI is inappropriate.**
+Tap **⋯** at the top right of the item, choose **Report AI picture** and pick a reason. Only that picture is sent to us, and it is removed from your closet right away; the item keeps the photo you took. Nobody else can see your closet, and the app has no way to meet other people or share pictures with them.
 
 **The picture doesn't match my item.**
 Tap **⋯** at the top right of the item and choose **Remake with AI**. It makes a new picture from the same photo and counts as one more item. If the photo was dark or much of the item was hidden, it works better to delete the item and photograph it again. The picture is made by AI, so small lettering or parts that weren't visible in your photo can differ a little from the real thing. To see the photo you took, tap **Original** next to the item's name.
